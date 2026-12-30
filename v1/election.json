@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-30T01:27:34Z",
+ "updatedAt": "2026-12-30T12:54:58Z",
  "calendar": {
   "firstRound": "2027-04-11",
   "secondRound": "2027-04-25",
@@ -5472,7 +5472,12 @@
    },
    "concerns": [
     "retraite"
-   ]
+   ],
+   "sameAs": "depart-libre",
+   "card": {
+    "text": "Choisir soi-même son âge de départ à la retraite",
+    "context": "Il n’y aurait plus d’âge légal. Seule compterait la durée cotisée, que chaque projet règle à sa façon."
+   }
   },
   {
    "id": "mesure-gabriel-attal-travail",
@@ -5584,7 +5589,7 @@
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
    },
-   "sameAs": "defense-pib",
+   "sameAs": "idee-armees",
    "axes": {
     "axe-defense": 1
    }
@@ -5598,6 +5603,11 @@
    "source": {
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+   },
+   "sameAs": "banque-logement",
+   "card": {
+    "text": "Créer une banque publique du logement",
+    "context": "Dans un projet, elle achèterait une part du logement avec l’acheteur pour réduire ses mensualités."
    }
   },
   {
@@ -5612,7 +5622,12 @@
    },
    "concerns": [
     "agriculteur"
-   ]
+   ],
+   "sameAs": "installation",
+   "card": {
+    "text": "Aider plus d’agriculteurs à s’installer",
+    "context": "L’un ferait porter l’achat des terres par le public, l’autre vise 10 000 installations par an."
+   }
   },
   {
    "id": "mesure-gabriel-attal-societe",
@@ -5651,12 +5666,17 @@
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation"
    },
+   "concerns": [
+    "salarie"
+   ],
+   "sameAs": "heures-sup",
    "axes": {
     "axe-travail": 1
    },
-   "concerns": [
-    "salarie"
-   ]
+   "card": {
+    "text": "Ne plus prélever de cotisations sur les heures supplémentaires",
+    "context": "Le seuil serait de 35 heures par semaine dans un projet, de 1 623 heures par an dans l’autre."
+   }
   },
   {
    "id": "mesure-bruno-retailleau-ecole",
@@ -5670,7 +5690,12 @@
    },
    "concerns": [
     "public"
-   ]
+   ],
+   "sameAs": "autonomie-ecoles",
+   "card": {
+    "text": "Donner plus d’autonomie aux écoles publiques",
+    "context": "Elles choisiraient par exemple leurs professeurs et leurs méthodes. Un projet en prévoit 1 000 d’ici 2032."
+   }
   },
   {
    "id": "mesure-bruno-retailleau-immigration",
@@ -5694,8 +5719,13 @@
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans"
    },
+   "sameAs": "centrales",
    "axes": {
     "axe-nucleaire": 1
+   },
+   "card": {
+    "text": "Faire durer plus longtemps les centrales nucléaires actuelles",
+    "context": "Jusqu’à 60 ans pour l’un, 80 ans pour l’autre."
    }
   },
   {
@@ -5766,7 +5796,11 @@
    },
    "concerns": [
     "parent"
-   ]
+   ],
+   "card": {
+    "text": "Verser 960 € par mois aux familles de trois enfants",
+    "context": "C’est le « Revenu familial » d’un programme. Avec quatre enfants, ce serait 1 200 €."
+   }
   },
   {
    "id": "mesure-david-lisnard-retraites",
@@ -5792,6 +5826,10 @@
    "source": {
     "title": "Programme de David Lisnard",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+   },
+   "card": {
+    "text": "Remplacer le CDI et le CDD par un seul contrat",
+    "context": "Il vaudrait pour les nouveaux emplois, avec des indemnités de départ progressives."
    }
   },
   {
@@ -5835,7 +5873,12 @@
    },
    "concerns": [
     "public"
-   ]
+   ],
+   "sameAs": "police-terrain",
+   "card": {
+    "text": "Mettre les policiers sur le terrain au moins la moitié du temps",
+    "context": "Un projet vise 70 %. Les deux veulent alléger le travail administratif."
+   }
   },
   {
    "id": "mesure-david-lisnard-immigration",
@@ -5967,6 +6010,11 @@
    "source": {
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+   },
+   "sameAs": "prevention",
+   "card": {
+    "text": "Dépenser plus pour éviter les maladies",
+    "context": "C’est la prévention. Un projet augmente ce budget de 50 %, l’autre paie ces actes autant que les soins."
    }
   },
   {
@@ -6031,8 +6079,13 @@
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
    },
+   "sameAs": "deficit",
    "axes": {
     "axe-etat": 1
+   },
+   "card": {
+    "text": "Ramener le déficit public sous 3 % de la richesse nationale",
+    "context": "Le déficit, c’est ce qui est dépensé en plus des recettes. Un des projets vise zéro en moins de 7 ans."
    }
   },
   {
@@ -6057,7 +6110,7 @@
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
    },
-   "sameAs": "defense-pib",
+   "sameAs": "idee-armees",
    "axes": {
     "axe-defense": 1
    }
@@ -6074,7 +6127,12 @@
    },
    "concerns": [
     "locataire"
-   ]
+   ],
+   "sameAs": "logements",
+   "card": {
+    "text": "Construire au moins 400 000 logements par an",
+    "context": "Les projets vont de 400 000 à 500 000 par an. L’un d’eux les veut tous à prix abordable."
+   }
   },
   {
    "id": "mesure-dominique-de-villepin-agriculture",
@@ -6157,6 +6215,10 @@
    },
    "axes": {
     "axe-peines": 1
+   },
+   "card": {
+    "text": "Décréter l’état d’urgence dans les zones touchées par le narcotrafic",
+    "context": "Ce régime d’exception serait limité dans le temps."
    }
   },
   {
@@ -6169,8 +6231,13 @@
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/immigration"
    },
+   "sameAs": "immigration-legale",
    "axes": {
     "axe-immigration": 1
+   },
+   "card": {
+    "text": "Réduire fortement l’immigration légale",
+    "context": "L’un veut la diviser par deux, l’autre mettre fin à 500 000 entrées par an."
    }
   },
   {
@@ -6230,12 +6297,17 @@
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
    },
+   "concerns": [
+    "agriculteur"
+   ],
+   "sameAs": "normes-agricoles",
    "axes": {
     "axe-ecologie": -1
    },
-   "concerns": [
-    "agriculteur"
-   ]
+   "card": {
+    "text": "Alléger les normes imposées aux agriculteurs",
+    "context": "L’un s’en tiendrait aux règles européennes, l’autre supprimerait deux normes pour chaque nouvelle."
+   }
   },
   {
    "id": "mesure-edouard-philippe-societe",
@@ -6251,7 +6323,11 @@
    "concerns": [
     "petits-revenus",
     "parent"
-   ]
+   ],
+   "card": {
+    "text": "Verser des allocations dès le premier enfant",
+    "context": "Aujourd’hui, elles commencent au deuxième."
+   }
   },
   {
    "id": "mesure-jean-luc-melenchon-retraites",
@@ -6264,12 +6340,16 @@
     "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
    },
    "sameAs": "retraite-60",
+   "concerns": [
+    "retraite"
+   ],
    "axes": {
     "axe-travail": -1
    },
-   "concerns": [
-    "retraite"
-   ]
+   "card": {
+    "text": "Baisser l’âge de départ à la retraite, par exemple à 60 ans",
+    "context": "Trois projets visent 60 ans. Un quatrième ne fixe pas d’âge."
+   }
   },
   {
    "id": "mesure-jean-luc-melenchon-travail",
@@ -6498,12 +6578,14 @@
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-priorites"
    },
-   "axes": {
-    "axe-protection": 1
-   },
    "concerns": [
     "etudiant"
-   ]
+   ],
+   "sameAs": "recherche",
+   "card": {
+    "text": "Augmenter fortement le budget de la recherche",
+    "context": "L’un doublerait le budget du CNRS, l’autre vise 3 % de la richesse nationale."
+   }
   },
   {
    "id": "mesure-juan-branco-securite",
@@ -6514,6 +6596,11 @@
    "source": {
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-justice"
+   },
+   "sameAs": "jures",
+   "card": {
+    "text": "Faire juger plus de crimes par des jurés citoyens",
+    "context": "Aujourd’hui, les cours criminelles jugent une partie des crimes sans jurés."
    }
   },
   {
@@ -6615,12 +6702,14 @@
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-economie"
    },
-   "axes": {
-    "axe-protection": 1
-   },
    "concerns": [
     "petits-revenus"
-   ]
+   ],
+   "sameAs": "aides-automatiques",
+   "card": {
+    "text": "Verser les aides sociales automatiquement, sans demande",
+    "context": "Le but est de toucher aussi ceux qui ne font pas la démarche."
+   }
   },
   {
    "id": "mesure-marine-le-pen-retraites",
@@ -6674,6 +6763,10 @@
    "sameAs": "frontieres",
    "axes": {
     "axe-immigration": 1
+   },
+   "card": {
+    "text": "Rétablir des contrôles aux frontières françaises",
+    "context": "Deux projets quitteraient l’espace Schengen, où l’on circule en principe sans contrôle."
    }
   },
   {
@@ -6697,8 +6790,13 @@
     "title": "Site de Marine Le Pen",
     "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
    },
+   "sameAs": "depenses-publiques",
    "axes": {
     "axe-etat": 1
+   },
+   "card": {
+    "text": "Réduire les dépenses publiques",
+    "context": "Selon les projets, de 50 à 197 milliards d’euros. L’un d’eux ne donne pas de montant."
    }
   },
   {
@@ -6892,7 +6990,8 @@
    },
    "concerns": [
     "retraite"
-   ]
+   ],
+   "sameAs": "depart-libre"
   },
   {
    "id": "mesure-olivier-becht-travail",
@@ -6903,6 +7002,10 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-5/"
+   },
+   "card": {
+    "text": "Garder le même contrat en passant d’une entreprise à l’autre",
+    "context": "Ce « CDI universel » garantirait aussi un revenu permanent."
    }
   },
   {
@@ -6940,7 +7043,8 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-7/"
-   }
+   },
+   "sameAs": "police-terrain"
   },
   {
    "id": "mesure-olivier-becht-immigration",
@@ -6966,8 +7070,13 @@
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-4/"
    },
+   "sameAs": "neutralite",
    "axes": {
     "axe-ecologie": 1
+   },
+   "card": {
+    "text": "Atteindre la neutralité carbone en 2050 au plus tard",
+    "context": "Un projet vise 2045, un autre l’inscrirait dans la Constitution."
    }
   },
   {
@@ -6980,6 +7089,7 @@
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-10/"
    },
+   "sameAs": "depenses-publiques",
    "axes": {
     "axe-etat": 1
    }
@@ -7058,12 +7168,18 @@
     "title": "Site de Solution démocratique",
     "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
    },
+   "concerns": [
+    "retraite"
+   ],
+   "sameAs": "referendum-reformes",
    "axes": {
     "axe-democratie": 1
    },
-   "concerns": [
-    "retraite"
-   ]
+   "card": {
+    "text": "Faire voter les Français sur les retraites, l’immigration et l’écologie",
+    "context": "Les grandes décisions passeraient par un référendum.",
+    "theme": "theme-institutions"
+   }
   },
   {
    "id": "mesure-clara-egger-sante",
@@ -7088,6 +7204,10 @@
    "source": {
     "title": "Site de Solution démocratique",
     "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+   },
+   "card": {
+    "text": "Publier les résultats de l’école et les comparer aux autres pays",
+    "context": ""
    }
   },
   {
@@ -7114,6 +7234,7 @@
     "title": "Site de Solution démocratique",
     "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
    },
+   "sameAs": "referendum-reformes",
    "axes": {
     "axe-democratie": 1
    }
@@ -7128,6 +7249,7 @@
     "title": "Site de Solution démocratique",
     "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
    },
+   "sameAs": "referendum-reformes",
    "axes": {
     "axe-democratie": 1
    }
@@ -7215,7 +7337,11 @@
     "title": "Programme de Debout la France",
     "url": "https://www.debout-la-france.fr/projet/sante/"
    },
-   "sameAs": "medecins-formes"
+   "sameAs": "medecins-formes",
+   "card": {
+    "text": "Former au moins 13 000 médecins par an",
+    "context": "Un programme compte environ 8 500 nouveaux diplômés par an aujourd’hui."
+   }
   },
   {
    "id": "mesure-nicolas-dupont-aignan-ecole",
@@ -7342,7 +7468,11 @@
    },
    "concerns": [
     "parent"
-   ]
+   ],
+   "card": {
+    "text": "Verser les allocations familiales sans tenir compte du revenu",
+    "context": "Toutes les familles y auraient droit, et les montants suivraient l’inflation."
+   }
   },
   {
    "id": "mesure-eric-zemmour-immigration",
@@ -7356,6 +7486,10 @@
    },
    "axes": {
     "axe-immigration": 1
+   },
+   "card": {
+    "text": "Arrêter toute immigration, même légale",
+    "context": "Les étrangers en situation irrégulière, délinquants ou chômeurs de longue durée devraient aussi partir."
    }
   },
   {
@@ -7432,12 +7566,18 @@
     "title": "Site d’Éric Zemmour",
     "url": "https://www.ericzemmour.fr/priorites"
    },
+   "concerns": [
+    "locataire"
+   ],
+   "sameAs": "priorite-nationale",
    "axes": {
     "axe-immigration": 1
    },
-   "concerns": [
-    "locataire"
-   ]
+   "card": {
+    "text": "Réserver aux Français le logement social et les allocations",
+    "context": "Les allocations familiales et les aides versées sans avoir cotisé seraient concernées.",
+    "theme": "theme-immigration"
+   }
   },
   {
    "id": "mesure-eric-zemmour-societe",
@@ -7449,12 +7589,13 @@
     "title": "Site d’Éric Zemmour",
     "url": "https://www.ericzemmour.fr/priorites"
    },
-   "axes": {
-    "axe-immigration": 1
-   },
    "concerns": [
     "parent"
-   ]
+   ],
+   "sameAs": "priorite-nationale",
+   "axes": {
+    "axe-immigration": 1
+   }
   },
   {
    "id": "mesure-anasse-kazib-retraites",
@@ -7467,12 +7608,12 @@
     "url": "https://anasse2027.fr/programme"
    },
    "sameAs": "retraite-60",
-   "axes": {
-    "axe-travail": -1
-   },
    "concerns": [
     "retraite"
-   ]
+   ],
+   "axes": {
+    "axe-travail": -1
+   }
   },
   {
    "id": "mesure-anasse-kazib-travail",
@@ -7557,6 +7698,10 @@
    },
    "axes": {
     "axe-etat": -1
+   },
+   "card": {
+    "text": "Confier les entreprises de l’énergie à leurs travailleurs",
+    "context": "Elles seraient expropriées, c’est-à-dire prises à leurs propriétaires."
    }
   },
   {
@@ -7635,8 +7780,13 @@
     "title": "Site de Raphaël Glucksmann",
     "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/"
    },
+   "sameAs": "climat",
    "axes": {
     "axe-ecologie": 1
+   },
+   "card": {
+    "text": "Dépenser plus d’argent public pour le climat",
+    "context": "Selon les projets, de 2 milliards d’euros par an à 200 milliards sur cinq ans."
    }
   },
   {
@@ -7691,6 +7841,11 @@
    "source": {
     "title": "Site de Raphaël Glucksmann",
     "url": "https://glucks2027.fr/revolution-ecologique/adaptation/"
+   },
+   "sameAs": "securite-civile",
+   "card": {
+    "text": "Donner plus de moyens aux pompiers et à la sécurité civile",
+    "context": "L’un débloquerait 1 milliard d’euros dès juin 2027, l’autre créerait un ministère."
    }
   },
   {
@@ -7760,12 +7915,12 @@
     "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
    },
    "sameAs": "retraite-60",
-   "axes": {
-    "axe-travail": -1
-   },
    "concerns": [
     "retraite"
-   ]
+   ],
+   "axes": {
+    "axe-travail": -1
+   }
   },
   {
    "id": "mesure-fabien-roussel-travail",
@@ -7874,9 +8029,7 @@
     "title": "Site de Fabien Roussel",
     "url": "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans"
    },
-   "axes": {
-    "axe-protection": 1
-   }
+   "sameAs": "logements"
   },
   {
    "id": "mesure-fabien-roussel-societe",
@@ -7922,6 +8075,7 @@
     "title": "Site de Nous France",
     "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-finances-publiques-croissance/"
    },
+   "sameAs": "depenses-publiques",
    "axes": {
     "axe-etat": 1
    }
@@ -7959,12 +8113,13 @@
     "title": "Programme des Patriotes (PDF)",
     "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
    },
-   "axes": {
-    "axe-travail": -1
-   },
    "concerns": [
     "retraite"
-   ]
+   ],
+   "sameAs": "retraite-60",
+   "axes": {
+    "axe-travail": -1
+   }
   },
   {
    "id": "mesure-florian-philippot-travail",
@@ -8140,7 +8295,8 @@
    "source": {
     "title": "Site de Delphine Batho",
     "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/"
-   }
+   },
+   "sameAs": "securite-civile"
   },
   {
    "id": "mesure-delphine-batho-energie",
@@ -8152,8 +8308,13 @@
     "title": "Site de Delphine Batho",
     "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/"
    },
+   "sameAs": "geothermie",
    "axes": {
     "axe-ecologie": 1
+   },
+   "card": {
+    "text": "Développer fortement la géothermie",
+    "context": "La chaleur du sous-sol sert à se chauffer l’hiver et à se rafraîchir l’été."
    }
   },
   {
@@ -8379,8 +8540,13 @@
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
    },
+   "sameAs": "normes",
    "axes": {
     "axe-etat": 1
+   },
+   "card": {
+    "text": "Supprimer un grand nombre de normes et de démarches",
+    "context": "Un projet vise la moitié en deux ans, un autre n’en créerait aucune pendant cinq ans."
    }
   },
   {
@@ -8493,6 +8659,10 @@
    },
    "axes": {
     "axe-ecologie": 1
+   },
+   "card": {
+    "text": "Réduire de moitié la part du pétrole, du gaz et du charbon d’ici 2035",
+    "context": "Ces énergies fossiles passeraient de près de 60 % à 30 %."
    }
   },
   {
@@ -8546,17 +8716,6 @@
    }
   },
   {
-   "id": "carte-gabriel-attal-ea760e68",
-   "candidateID": "gabriel-attal",
-   "themeID": "theme-societe",
-   "title": "Verser automatiquement les aides aux parents seuls",
-   "detail": "",
-   "source": {
-    "title": "Programme de Gabriel Attal (PDF)",
-    "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
-   }
-  },
-  {
    "id": "carte-gabriel-attal-a7f1c763",
    "candidateID": "gabriel-attal",
    "themeID": "theme-ecole",
@@ -8594,7 +8753,11 @@
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
    },
-   "sameAs": "normes-importations"
+   "sameAs": "normes-importations",
+   "card": {
+    "text": "Imposer nos normes aux produits importés",
+    "context": "Un des projets interdirait ceux qui ne les respectent pas."
+   }
   },
   {
    "id": "carte-gabriel-attal-0efefdfb",
@@ -8617,6 +8780,7 @@
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
    },
+   "sameAs": "geothermie",
    "axes": {
     "axe-ecologie": 1
    }
@@ -8693,6 +8857,7 @@
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
    },
+   "sameAs": "neutralite",
    "axes": {
     "axe-ecologie": 1
    }
@@ -8706,6 +8871,11 @@
    "source": {
     "title": "Programme de Gabriel Attal",
     "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail"
+   },
+   "sameAs": "accidents-travail",
+   "card": {
+    "text": "Se fixer un objectif chiffré contre les accidents du travail",
+    "context": "Deux fois moins d’accidents en dix ans pour l’un, aucun mort en 2032 pour l’autre."
    }
   },
   {
@@ -8718,8 +8888,13 @@
     "title": "Programme de Gabriel Attal",
     "url": "https://attalpresident.fr/programme/mesures/preference-europeenne-defense"
    },
+   "sameAs": "armes-europe",
    "axes": {
     "axe-souverainete": -1
+   },
+   "card": {
+    "text": "Acheter en priorité des armes fabriquées en Europe",
+    "context": "Un projet veut que les pays de l’Union y consacrent 1 % de leur richesse."
    }
   },
   {
@@ -8732,8 +8907,13 @@
     "title": "Programme de Gabriel Attal (PDF)",
     "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
    },
+   "sameAs": "garantie-loyers",
    "axes": {
     "axe-protection": 1
+   },
+   "card": {
+    "text": "Créer une garantie publique contre les loyers impayés",
+    "context": "Si le locataire ne peut pas payer, le propriétaire serait quand même payé."
    }
   },
   {
@@ -8746,6 +8926,7 @@
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-4/"
    },
+   "sameAs": "normes",
    "axes": {
     "axe-etat": 1
    }
@@ -8770,6 +8951,11 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-4/"
+   },
+   "sameAs": "actionnariat",
+   "card": {
+    "text": "Aider les salariés à devenir actionnaires de leur entreprise",
+    "context": "Un des projets supprime la contribution que l’employeur paie sur ces actions."
    }
   },
   {
@@ -8781,6 +8967,11 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-5/"
+   },
+   "sameAs": "accessibilite",
+   "card": {
+    "text": "Rendre les lieux publics accessibles aux personnes handicapées",
+    "context": "Selon les projets : bâtiments publics, centres-villes, gares, ou tout lieu qui accueille du public."
    }
   },
   {
@@ -8804,8 +8995,13 @@
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-7/"
    },
+   "sameAs": "drones",
    "axes": {
     "axe-defense": 1
+   },
+   "card": {
+    "text": "Équiper l’armée d’un très grand nombre de drones",
+    "context": "100 000 d’ici cinq ans pour l’un, un million par an d’ici 2032 pour l’autre."
    }
   },
   {
@@ -8890,6 +9086,7 @@
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-10/"
    },
+   "sameAs": "deficit",
    "axes": {
     "axe-etat": 1
    }
@@ -8939,7 +9136,8 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-6/"
-   }
+   },
+   "sameAs": "prevention"
   },
   {
    "id": "carte-olivier-becht-e228303b",
@@ -8975,6 +9173,10 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-5/"
+   },
+   "card": {
+    "text": "Calculer la retraite avec des points gagnés à chaque année de travail",
+    "context": "Aujourd’hui, le régime général compte surtout en trimestres."
    }
   },
   {
@@ -8986,7 +9188,8 @@
    "source": {
     "title": "Programme d’Olivier Becht",
     "url": "https://becht2027.fr/chapitre/partie-4/"
-   }
+   },
+   "sameAs": "recherche"
   },
   {
    "id": "carte-olivier-becht-0bfd811b",
@@ -9116,6 +9319,11 @@
    "source": {
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-democratie"
+   },
+   "sameAs": "sondages",
+   "card": {
+    "text": "Interdire les sondages longtemps avant la présidentielle",
+    "context": "Pendant un an pour l’un, tant que les candidats ne sont pas connus pour l’autre."
    }
   },
   {
@@ -9188,20 +9396,6 @@
    }
   },
   {
-   "id": "carte-juan-branco-dea859b8",
-   "candidateID": "juan-branco",
-   "themeID": "theme-budget",
-   "title": "Supprimer 267 taxes à faible rendement",
-   "detail": "",
-   "source": {
-    "title": "Programme de Juan Branco",
-    "url": "https://ruches.org/le-projet#sec-economie"
-   },
-   "axes": {
-    "axe-etat": 1
-   }
-  },
-  {
    "id": "carte-juan-branco-4e3a916b",
    "candidateID": "juan-branco",
    "themeID": "theme-agriculture",
@@ -9261,8 +9455,13 @@
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-sante"
    },
+   "sameAs": "medicaments",
    "axes": {
     "axe-etat": -1
+   },
+   "card": {
+    "text": "Créer un producteur public de médicaments",
+    "context": ""
    }
   },
   {
@@ -9419,6 +9618,7 @@
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-exterieur"
    },
+   "sameAs": "drones",
    "axes": {
     "axe-defense": 1
    }
@@ -9432,20 +9632,11 @@
    "source": {
     "title": "Programme de Juan Branco",
     "url": "https://ruches.org/le-projet#sec-economie"
-   }
-  },
-  {
-   "id": "carte-clara-egger-76b1e8fe",
-   "candidateID": "clara-egger",
-   "themeID": "theme-budget",
-   "title": "Permettre aux citoyens de proposer leur propre budget",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
    },
-   "axes": {
-    "axe-democratie": 1
+   "sameAs": "allocation-unique",
+   "card": {
+    "text": "Remplacer plusieurs aides sociales par une seule allocation",
+    "context": "Un des projets en ferait un revenu minimal universel."
    }
   },
   {
@@ -9453,17 +9644,6 @@
    "candidateID": "clara-egger",
    "themeID": "theme-europe",
    "title": "Défendre une Europe où chaque peuple choisit sa coopération",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-4000c0f8",
-   "candidateID": "clara-egger",
-   "themeID": "theme-ecole",
-   "title": "Soumettre la politique éducative à l’évaluation de chaque Français",
    "detail": "",
    "source": {
     "title": "Site de Solution démocratique",
@@ -9485,103 +9665,6 @@
    }
   },
   {
-   "id": "carte-clara-egger-79dea8be",
-   "candidateID": "clara-egger",
-   "themeID": "theme-energie",
-   "title": "Organiser un référendum sur l’avenir du nucléaire",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   },
-   "axes": {
-    "axe-democratie": 1
-   }
-  },
-  {
-   "id": "carte-clara-egger-5f5f8b9d",
-   "candidateID": "clara-egger",
-   "themeID": "theme-securite",
-   "title": "Laisser la sécurité au gouvernement, responsable devant le Parlement",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-e106b9f3",
-   "candidateID": "clara-egger",
-   "themeID": "theme-europe",
-   "title": "Soumettre au vote des citoyens les traités qui touchent à la Constitution",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   },
-   "axes": {
-    "axe-democratie": 1
-   }
-  },
-  {
-   "id": "carte-clara-egger-c8444dd3",
-   "candidateID": "clara-egger",
-   "themeID": "theme-sante",
-   "title": "Expliquer publiquement les décisions sanitaires, surtout en temps de crise",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-829a71b3",
-   "candidateID": "clara-egger",
-   "themeID": "theme-ecole",
-   "title": "Juger la politique scolaire sur son efficacité au regard de l’argent dépensé",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-cc31a790",
-   "candidateID": "clara-egger",
-   "themeID": "theme-immigration",
-   "title": "Fixer clairement les priorités du droit d’asile, sous le contrôle des Français",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-dc41b429",
-   "candidateID": "clara-egger",
-   "themeID": "theme-institutions",
-   "title": "Faire appliquer les décisions votées par les citoyens",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   },
-   "axes": {
-    "axe-democratie": 1
-   }
-  },
-  {
-   "id": "carte-clara-egger-fc61048e",
-   "candidateID": "clara-egger",
-   "themeID": "theme-europe",
-   "title": "Respecter les traités en vigueur, sauf si les Français décident d’en sortir",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
    "id": "carte-clara-egger-0b2c7ad3",
    "candidateID": "clara-egger",
    "themeID": "theme-institutions",
@@ -9590,34 +9673,6 @@
    "source": {
     "title": "Site de Solution démocratique",
     "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-2edd5aea",
-   "candidateID": "clara-egger",
-   "themeID": "theme-budget",
-   "title": "Déposer le budget début septembre pour un vote des électeurs mi-décembre",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   },
-   "axes": {
-    "axe-democratie": 1
-   }
-  },
-  {
-   "id": "carte-clara-egger-d4207ef7",
-   "candidateID": "clara-egger",
-   "themeID": "theme-institutions",
-   "title": "Faire valider par les citoyens les décisions prises en urgence",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   },
-   "axes": {
-    "axe-democratie": 1
    }
   },
   {
@@ -9651,20 +9706,6 @@
    "source": {
     "title": "Site de Solution démocratique",
     "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   }
-  },
-  {
-   "id": "carte-clara-egger-b33dc6cb",
-   "candidateID": "clara-egger",
-   "themeID": "theme-institutions",
-   "title": "Soumettre à référendum toute loi qui touche au fonctionnement de la justice",
-   "detail": "",
-   "source": {
-    "title": "Site de Solution démocratique",
-    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
-   },
-   "axes": {
-    "axe-democratie": 1
    }
   },
   {
@@ -9704,17 +9745,6 @@
    }
   },
   {
-   "id": "carte-marine-le-pen-2590b49d",
-   "candidateID": "marine-le-pen",
-   "themeID": "theme-institutions",
-   "title": "Créer un ministère d’État des Outre-mer et du domaine maritime",
-   "detail": "",
-   "source": {
-    "title": "Site de Marine Le Pen",
-    "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
-   }
-  },
-  {
    "id": "carte-marine-le-pen-70b4cce1",
    "candidateID": "marine-le-pen",
    "themeID": "theme-securite",
@@ -9726,6 +9756,10 @@
    },
    "axes": {
     "axe-peines": 1
+   },
+   "card": {
+    "text": "Faire payer tous les dégâts aux auteurs de dégradations",
+    "context": ""
    }
   },
   {
@@ -9737,7 +9771,8 @@
    "source": {
     "title": "Site de Marine Le Pen",
     "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
-   }
+   },
+   "sameAs": "allocation-unique"
   },
   {
    "id": "carte-marine-le-pen-3b555b8e",
@@ -9749,6 +9784,7 @@
     "title": "Site de Marine Le Pen",
     "url": "https://marinelepen.com/materiel-de-campagne/defendons-la-republique/01a21885-6629-7f9d-8970-2f05047d2396"
    },
+   "sameAs": "immigration-legale",
    "axes": {
     "axe-immigration": 1
    }
@@ -9879,6 +9915,10 @@
    "source": {
     "title": "Site de Marine Le Pen",
     "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+   },
+   "card": {
+    "text": "Verser à plus de salariés une part des bénéfices de l’entreprise",
+    "context": "C’est le rôle de l’intéressement et de la participation."
    }
   },
   {
@@ -9977,8 +10017,13 @@
     "title": "Site de Marine Le Pen",
     "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
    },
+   "sameAs": "taxe-frontieres",
    "axes": {
     "axe-souverainete": 1
+   },
+   "card": {
+    "text": "Taxer davantage les produits importés qui polluent",
+    "context": "L’un taxe leur carbone, l’autre ajoute des droits de douane écologiques et une taxe au kilomètre."
    }
   },
   {
@@ -10062,7 +10107,8 @@
    "source": {
     "title": "Document de Nouvelle Énergie (PDF)",
     "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf"
-   }
+   },
+   "sameAs": "normes-importations"
   },
   {
    "id": "carte-david-lisnard-b42dd118",
@@ -10110,6 +10156,7 @@
     "title": "Programme de David Lisnard",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/"
    },
+   "sameAs": "centrales",
    "axes": {
     "axe-nucleaire": 1
    }
@@ -10134,7 +10181,8 @@
    "source": {
     "title": "Programme de David Lisnard",
     "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf"
-   }
+   },
+   "sameAs": "aides-automatiques"
   },
   {
    "id": "carte-david-lisnard-01b2e6c5",
@@ -10171,6 +10219,10 @@
    "source": {
     "title": "Programme de David Lisnard",
     "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf"
+   },
+   "card": {
+    "text": "Payer les heures supplémentaires 10 % de plus, au lieu de 25 %",
+    "context": "Aujourd’hui, sans accord dans l’entreprise, les huit premières de la semaine sont payées 25 % de plus."
    }
   },
   {
@@ -10226,7 +10278,8 @@
    "source": {
     "title": "Document de Nouvelle Énergie (PDF)",
     "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf"
-   }
+   },
+   "sameAs": "installation"
   },
   {
    "id": "carte-david-lisnard-7e99cdb3",
@@ -10238,8 +10291,13 @@
     "title": "Programme de David Lisnard",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
    },
+   "sameAs": "retention",
    "axes": {
     "axe-immigration": 1
+   },
+   "card": {
+    "text": "Garder en rétention jusqu’à 24 mois les étrangers à expulser",
+    "context": "Un des projets ne vise que ceux qui sortent de prison."
    }
   },
   {
@@ -10390,6 +10448,11 @@
    "source": {
     "title": "Programme de Jean-Luc Mélenchon",
     "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
+   },
+   "sameAs": "corse",
+   "card": {
+    "text": "Donner plus de pouvoirs à la Corse",
+    "context": "L’un garantirait son statut dans la Constitution, l’autre renforcerait la collectivité et les communes."
    }
   },
   {
@@ -10490,7 +10553,8 @@
    "source": {
     "title": "Programme de Jean-Luc Mélenchon",
     "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
-   }
+   },
+   "sameAs": "sondages"
   },
   {
    "id": "carte-jean-luc-melenchon-3966dc38",
@@ -10567,6 +10631,7 @@
     "title": "Programme de Jean-Luc Mélenchon",
     "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4"
    },
+   "sameAs": "medicaments",
    "axes": {
     "axe-etat": -1
    }
@@ -10594,7 +10659,8 @@
    "source": {
     "title": "Programme de Jean-Luc Mélenchon",
     "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2"
-   }
+   },
+   "sameAs": "jures"
   },
   {
    "id": "carte-jean-luc-melenchon-abc5ed9e",
@@ -10682,9 +10748,7 @@
     "title": "Programme de Jean-Luc Mélenchon",
     "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
    },
-   "axes": {
-    "axe-protection": 1
-   }
+   "sameAs": "logements"
   },
   {
    "id": "carte-jean-luc-melenchon-d6bdc583",
@@ -10710,6 +10774,7 @@
     "title": "Programme de Jean-Luc Mélenchon",
     "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2"
    },
+   "sameAs": "taxe-frontieres",
    "axes": {
     "axe-souverainete": 1
    }
@@ -10746,6 +10811,7 @@
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/travail"
    },
+   "sameAs": "heures-sup",
    "axes": {
     "axe-travail": 1
    }
@@ -10760,6 +10826,7 @@
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
    },
+   "sameAs": "climat",
    "axes": {
     "axe-ecologie": 1
    }
@@ -10926,7 +10993,8 @@
    "source": {
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/logement"
-   }
+   },
+   "sameAs": "logements"
   },
   {
    "id": "carte-edouard-philippe-b5afc3ba",
@@ -10952,9 +11020,9 @@
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/defense"
    },
+   "sameAs": "armes-europe",
    "axes": {
-    "axe-souverainete": -1,
-    "axe-defense": 1
+    "axe-souverainete": -1
    }
   },
   {
@@ -10966,7 +11034,8 @@
    "source": {
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/handicap"
-   }
+   },
+   "sameAs": "accessibilite"
   },
   {
    "id": "carte-edouard-philippe-ec3181b9",
@@ -10989,6 +11058,7 @@
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/entreprises"
    },
+   "sameAs": "normes",
    "axes": {
     "axe-etat": 1
    }
@@ -11002,7 +11072,8 @@
    "source": {
     "title": "Programme d’Édouard Philippe",
     "url": "https://www.edouardphilippe.fr/programme/ecole"
-   }
+   },
+   "sameAs": "autonomie-ecoles"
   },
   {
    "id": "carte-edouard-philippe-edbbfee1",
@@ -11062,7 +11133,8 @@
    "source": {
     "title": "Projet de Natacha Polony",
     "url": "https://www.npolony.fr/projet/ecole/programme-ecole.pdf"
-   }
+   },
+   "sameAs": "autonomie-ecoles"
   },
   {
    "id": "carte-natacha-polony-c1b90464",
@@ -11085,6 +11157,7 @@
     "title": "Projet de Natacha Polony",
     "url": "https://www.npolony.fr/projet/paysans"
    },
+   "sameAs": "normes-agricoles",
    "axes": {
     "axe-ecologie": -1
    }
@@ -11133,7 +11206,8 @@
    "source": {
     "title": "Projet de Natacha Polony",
     "url": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf"
-   }
+   },
+   "sameAs": "accessibilite"
   },
   {
    "id": "carte-natacha-polony-fc1abf70",
@@ -11144,7 +11218,8 @@
    "source": {
     "title": "Projet de Natacha Polony",
     "url": "https://www.npolony.fr/projet/corse"
-   }
+   },
+   "sameAs": "corse"
   },
   {
    "id": "carte-natacha-polony-8c51eaaa",
@@ -11188,6 +11263,10 @@
    "source": {
     "title": "Projet de Natacha Polony",
     "url": "https://www.npolony.fr/projet/mesures"
+   },
+   "card": {
+    "text": "Économiser 30 milliards d’euros sur les réductions d’impôt",
+    "context": "On appelle ces avantages des niches fiscales."
    }
   },
   {
@@ -11214,6 +11293,10 @@
    },
    "axes": {
     "axe-democratie": 1
+   },
+   "card": {
+    "text": "Faire annuler une loi récente avec 500 000 signatures",
+    "context": "Il faudrait les réunir en cent jours."
    }
   },
   {
@@ -11333,17 +11416,6 @@
    }
   },
   {
-   "id": "carte-natacha-polony-f1c77e4e",
-   "candidateID": "natacha-polony",
-   "themeID": "theme-securite",
-   "title": "Inscrire dans la loi la protection des enfants comme priorité de la justice",
-   "detail": "",
-   "source": {
-    "title": "Projet de Natacha Polony",
-    "url": "https://www.npolony.fr/projet/enfants"
-   }
-  },
-  {
    "id": "carte-bruno-retailleau-80476f7d",
    "candidateID": "bruno-retailleau",
    "themeID": "theme-logement",
@@ -11353,8 +11425,14 @@
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations"
    },
+   "sameAs": "dons",
    "axes": {
     "axe-riches": -1
+   },
+   "card": {
+    "text": "Donner plus d’argent à ses proches sans payer d’impôt",
+    "context": "Jusqu’à 150 000 € à un jeune de sa famille, ou 100 000 € à quelqu’un hors de sa famille.",
+    "theme": "theme-budget"
    }
   },
   {
@@ -11366,6 +11444,10 @@
    "source": {
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/preserver-et-renforcer-l-epargne-retraite-volontaire"
+   },
+   "card": {
+    "text": "Rembourser 30 % de l’épargne retraite de ceux qui ne paient pas d’impôt",
+    "context": "L’État verserait cette somme sous forme de crédit d’impôt."
    }
   },
   {
@@ -11419,6 +11501,10 @@
    },
    "axes": {
     "axe-etat": 1
+   },
+   "card": {
+    "text": "Supprimer une règle chaque fois qu’on en crée une nouvelle",
+    "context": "Les deux devraient avoir le même coût."
    }
   },
   {
@@ -11441,7 +11527,8 @@
    "source": {
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-la-taxe-qui-penalise-l-actionnariat-salarie"
-   }
+   },
+   "sameAs": "actionnariat"
   },
   {
    "id": "carte-bruno-retailleau-35ec89d2",
@@ -11452,20 +11539,6 @@
    "source": {
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/faciliter-la-reprise-des-exploitations-agricoles"
-   }
-  },
-  {
-   "id": "carte-bruno-retailleau-c4a8808f",
-   "candidateID": "bruno-retailleau",
-   "themeID": "theme-institutions",
-   "title": "Abaisser à 2,5 millions de signatures le référendum d’initiative partagée",
-   "detail": "",
-   "source": {
-    "title": "Programme de Bruno Retailleau",
-    "url": "https://www.avecretailleau.fr/projet/mesure/abaisser-le-seuil-du-referendum-d-initiative-partagee"
-   },
-   "axes": {
-    "axe-democratie": 1
    }
   },
   {
@@ -11542,6 +11615,7 @@
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu"
    },
+   "sameAs": "frontieres",
    "axes": {
     "axe-immigration": 1
    }
@@ -11555,20 +11629,6 @@
    "source": {
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe"
-   }
-  },
-  {
-   "id": "carte-bruno-retailleau-669d16d6",
-   "candidateID": "bruno-retailleau",
-   "themeID": "theme-budget",
-   "title": "Réduire le périmètre de l’État de 32 milliards d’euros",
-   "detail": "",
-   "source": {
-    "title": "Programme de Bruno Retailleau",
-    "url": "https://www.avecretailleau.fr/projet/mesure/faire-moins-perimetre-revu-politiques-au-tamis-dispositifs"
-   },
-   "axes": {
-    "axe-etat": 1
    }
   },
   {
@@ -11608,6 +11668,10 @@
    "source": {
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-aux-familles"
+   },
+   "card": {
+    "text": "Donner la priorité aux actifs et aux familles pour un logement social",
+    "context": ""
    }
   },
   {
@@ -11642,6 +11706,7 @@
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour"
    },
+   "sameAs": "depenses-publiques",
    "axes": {
     "axe-etat": 1
    }
@@ -11681,6 +11746,7 @@
     "title": "Programme de Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle"
    },
+   "sameAs": "retention",
    "axes": {
     "axe-immigration": 1
    }
@@ -11730,7 +11796,8 @@
    "source": {
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html"
-   }
+   },
+   "sameAs": "accessibilite"
   },
   {
    "id": "carte-dominique-de-villepin-bab9b17e",
@@ -11742,6 +11809,7 @@
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html"
    },
+   "sameAs": "dons",
    "axes": {
     "axe-riches": -1
    }
@@ -11823,6 +11891,10 @@
    },
    "axes": {
     "axe-riches": 1
+   },
+   "card": {
+    "text": "Verser 1 € aux salariés pour 2 € versés aux actionnaires",
+    "context": "L’argent versé aux actionnaires s’appelle les dividendes."
    }
   },
   {
@@ -11924,6 +11996,10 @@
    },
    "axes": {
     "axe-protection": 1
+   },
+   "card": {
+    "text": "Limiter ce que chacun paie pour se soigner, selon ses revenus",
+    "context": "C’est le reste à charge : ce qui n’est pas remboursé. Le plafond serait annuel."
    }
   },
   {
@@ -11957,7 +12033,8 @@
    "source": {
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
-   }
+   },
+   "sameAs": "accidents-travail"
   },
   {
    "id": "carte-dominique-de-villepin-13f20a5a",
@@ -11969,6 +12046,7 @@
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
    },
+   "sameAs": "neutralite",
    "axes": {
     "axe-ecologie": 1
    }
@@ -12004,7 +12082,8 @@
    "source": {
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
-   }
+   },
+   "sameAs": "banque-logement"
   },
   {
    "id": "carte-dominique-de-villepin-0bc61e02",
@@ -12027,6 +12106,7 @@
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
    },
+   "sameAs": "climat",
    "axes": {
     "axe-ecologie": 1
    }
@@ -12040,6 +12120,10 @@
    "source": {
     "title": "Programme de Dominique de Villepin",
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+   },
+   "card": {
+    "text": "Apprendre aux élèves à prendre soin de leur santé",
+    "context": "Du primaire au lycée."
    }
   },
   {
@@ -16251,5 +16335,2102 @@
    ],
    "duels": []
   }
- ]
+ ],
+ "explanations": {
+  "idee-retraite-age": {
+   "meaning": "Il faudrait travailler plus longtemps avant d’avoir le droit de partir à la retraite, même avec une carrière complète.",
+   "pros": "On vit plus longtemps : travailler plus aide à payer les pensions sans augmenter les cotisations.",
+   "cons": "C’est plus dur pour les métiers pénibles et pour ceux qui ont commencé jeunes."
+  },
+  "idee-capitalisation": {
+   "meaning": "Une partie de ce que tu cotises serait placée à ton nom, par exemple en Bourse, au lieu de payer tout de suite les retraités actuels.",
+   "pros": "L’argent placé peut rapporter, et le système dépend moins du nombre d’actifs.",
+   "cons": "Les placements peuvent perdre de la valeur, et il faut payer deux systèmes pendant la transition."
+  },
+  "idee-smic": {
+   "meaning": "Le Smic est le salaire minimum légal. L’État déciderait d’une hausse en plus de celle qui suit déjà les prix.",
+   "pros": "Les plus petits salaires vivent mieux et dépensent plus dans les commerces.",
+   "cons": "Un salaire minimum plus élevé peut freiner les embauches dans les petites entreprises."
+  },
+  "idee-net": {
+   "meaning": "Entre le brut et le net, une partie du salaire part en cotisations et en CSG. En prélever moins laisserait plus d’argent sur la fiche de paie.",
+   "pros": "Le travail rapporte plus, sans que l’entreprise paie davantage.",
+   "cons": "Il faut trouver d’autres recettes, ou réduire ce que paie la Sécurité sociale."
+  },
+  "idee-fortunes": {
+   "meaning": "Les personnes les plus riches paieraient plus chaque année sur ce qu’elles possèdent, par exemple leurs actions et pas seulement leurs immeubles.",
+   "pros": "Ceux qui possèdent le plus participent davantage à l’effort commun.",
+   "cons": "Des fortunes peuvent quitter le pays, ou investir moins dans les entreprises."
+  },
+  "idee-entreprises": {
+   "meaning": "Les entreprises garderaient une plus grande part de leur argent, avec moins d’impôt sur leurs bénéfices ou sur leur production.",
+   "pros": "Elles peuvent investir, embaucher et mieux résister à la concurrence étrangère.",
+   "cons": "L’État perd des recettes, sans garantie que l’argent serve à l’emploi."
+  },
+  "idee-fonctionnaires": {
+   "meaning": "Il y aurait moins d’agents publics, le plus souvent en ne remplaçant pas tous les départs à la retraite.",
+   "pros": "La dépense publique baisse et l’administration est poussée à se simplifier.",
+   "cons": "Il peut manquer du monde à l’école, à l’hôpital ou aux guichets."
+  },
+  "idee-succession": {
+   "meaning": "Quand un parent meurt, ses enfants recevraient tout son patrimoine sans rien payer à l’État.",
+   "pros": "Cet argent a déjà été taxé, et les parents travaillent pour le transmettre.",
+   "cons": "Cela profite surtout aux grosses successions et creuse les écarts de départ."
+  },
+  "idee-ric": {
+   "meaning": "Assez de citoyens pourraient déclencher eux-mêmes un vote national sur une question, sans attendre le président ni le Parlement.",
+   "pros": "Les citoyens décident directement, même entre deux élections.",
+   "cons": "Une question compliquée se résume mal à oui ou non, et la campagne peut s’enflammer."
+  },
+  "idee-vote-blanc": {
+   "meaning": "Les bulletins blancs compteraient dans le résultat. Un candidat pourrait donc gagner avec moins de 50 % de tous les votes.",
+   "pros": "Ceux qui se déplacent sans être convaincus sont enfin entendus.",
+   "cons": "Le vainqueur peut paraître affaibli, ou il faut refaire l’élection."
+  },
+  "idee-proportionnelle": {
+   "meaning": "Un parti qui obtient 20 % des voix aurait à peu près 20 % des sièges à l’Assemblée.",
+   "pros": "L’Assemblée ressemble davantage au vote des Français.",
+   "cons": "Il est plus difficile d’avoir une majorité, et le lien avec le député local s’affaiblit."
+  },
+  "idee-nucleaire": {
+   "meaning": "La France bâtirait de nouvelles centrales qui produisent de l’électricité à partir d’uranium, avec peu de CO2.",
+   "pros": "C’est une électricité peu polluante pour le climat, disponible jour et nuit.",
+   "cons": "Les chantiers sont longs et chers, et il faut stocker les déchets radioactifs."
+  },
+  "idee-eoliennes": {
+   "meaning": "L’État n’aiderait plus à installer de nouvelles éoliennes, par exemple par des prix d’achat garantis.",
+   "pros": "Cela protège les paysages et économise de l’argent public.",
+   "cons": "On se prive d’une énergie renouvelable, alors que les besoins en électricité augmentent."
+  },
+  "idee-pesticides": {
+   "meaning": "Les agriculteurs utiliseraient beaucoup moins de produits contre les insectes, les maladies et les mauvaises herbes.",
+   "pros": "L’eau, la santé et la biodiversité sont mieux protégées.",
+   "cons": "Les récoltes peuvent baisser si aucune solution de remplacement n’est prête."
+  },
+  "idee-libre-echange": {
+   "meaning": "La France dirait non aux futurs traités qui facilitent le commerce avec des pays hors de l’Union européenne.",
+   "pros": "Les agriculteurs et les usines sont protégés de produits faits avec d’autres règles.",
+   "cons": "Les entreprises qui exportent perdent des clients, et certains produits coûtent plus cher."
+  },
+  "idee-ukraine": {
+   "meaning": "La France continuerait à envoyer de l’argent, du matériel militaire ou de l’aide humanitaire à l’Ukraine.",
+   "pros": "Aider un pays envahi protège aussi la sécurité de l’Europe.",
+   "cons": "Cela coûte cher et peut entraîner la France plus loin dans le conflit."
+  },
+  "idee-armees": {
+   "meaning": "L’État dépenserait plus pour les soldats, les avions, les navires et les munitions.",
+   "pros": "Le monde est plus dangereux : il faut pouvoir se défendre seul.",
+   "cons": "Cet argent manque ailleurs, par exemple à l’hôpital ou à l’école."
+  },
+  "idee-service": {
+   "meaning": "Tous les jeunes devraient donner quelques mois à l’armée ou à une mission utile, comme les secours ou l’environnement.",
+   "pros": "Les jeunes de tous les milieux se rencontrent et apprennent à être utiles.",
+   "cons": "Il coûte cher et retarde les études ou le premier emploi."
+  },
+  "idee-droit-du-sol": {
+   "meaning": "La règle actuelle resterait : naître en France et y grandir permet de devenir français, même avec des parents étrangers.",
+   "pros": "Un enfant qui grandit ici est d’ici : c’est une tradition ancienne.",
+   "cons": "La nationalité devrait dépendre d’une demande ou de la famille, pas du lieu de naissance."
+  },
+  "idee-regroupement": {
+   "meaning": "Un étranger installé en France devrait remplir plus de conditions pour faire venir son mari, sa femme ou ses enfants.",
+   "pros": "Les familles arrivent dans de meilleures conditions et les entrées diminuent.",
+   "cons": "Vivre en famille est un droit et aide à s’intégrer."
+  },
+  "idee-regularisation": {
+   "meaning": "Les étrangers qui travaillent en France sans papiers recevraient un titre de séjour.",
+   "pros": "Ils travaillent déjà : ils seraient déclarés, cotiseraient et seraient protégés.",
+   "cons": "Cela peut encourager d’autres personnes à venir sans autorisation."
+  },
+  "idee-peines": {
+   "meaning": "Pour certains délits, le juge ne pourrait pas descendre sous une peine fixée par la loi.",
+   "pros": "La sanction est connue d’avance et la même partout.",
+   "cons": "Le juge ne peut plus tenir compte de chaque situation, et les prisons se remplissent."
+  },
+  "idee-prisons": {
+   "meaning": "L’État construirait ou agrandirait des prisons, aujourd’hui trop pleines.",
+   "pros": "Les peines sont appliquées et les conditions de détention s’améliorent.",
+   "cons": "C’est cher, et d’autres peines que la prison peuvent mieux éviter la récidive."
+  },
+  "idee-enseignants": {
+   "meaning": "Les professeurs seraient mieux payés, en début de carrière ou tout au long.",
+   "pros": "Le métier attire à nouveau et les classes ont un professeur.",
+   "cons": "La dépense est très forte, car ils sont très nombreux."
+  },
+  "idee-parcoursup": {
+   "meaning": "Les lycéens ne passeraient plus par ce site, qui classe les dossiers pour attribuer les places après le bac.",
+   "pros": "La sélection est jugée stressante et peu claire pour les familles.",
+   "cons": "Il faut quand même répartir les places, et l’ancien système avait recours au tirage au sort."
+  },
+  "idee-medecins": {
+   "meaning": "Un médecin ne pourrait plus ouvrir son cabinet partout : il lui faudrait un accord dans les zones qui en ont déjà beaucoup.",
+   "pros": "Les médecins se répartissent mieux entre les territoires.",
+   "cons": "Cela peut décourager des étudiants, alors qu’il manque de médecins presque partout."
+  },
+  "idee-loyers": {
+   "meaning": "La loi fixerait un loyer maximum selon la ville, la surface et le type de logement.",
+   "pros": "Se loger reste possible pour les revenus moyens et modestes.",
+   "cons": "Des propriétaires peuvent renoncer à louer, ce qui réduit l’offre."
+  },
+  "idee-passoires": {
+   "meaning": "Les logements qui perdent le plus de chaleur pourraient de nouveau être loués sans travaux.",
+   "pros": "Plus de logements reviennent sur le marché, alors qu’il en manque.",
+   "cons": "Les locataires ont froid et paient de grosses factures de chauffage."
+  },
+  "idee-sru": {
+   "meaning": "Les villes ne seraient plus obligées d’avoir une part minimale de logements à loyer modéré.",
+   "pros": "Chaque maire décide selon le terrain et les besoins de sa commune.",
+   "cons": "Des villes riches peuvent refuser d’en construire."
+  },
+  "idee-audiovisuel": {
+   "meaning": "L’État donnerait moins d’argent aux chaînes et radios publiques, comme France 2, France Inter ou Arte.",
+   "pros": "C’est une économie, et il existe déjà beaucoup de médias privés.",
+   "cons": "Moins d’argent, c’est moins d’information locale, de culture et d’indépendance."
+  },
+  "idee-temps-travail": {
+   "meaning": "Le nombre d’heures par semaine serait négocié dans chaque entreprise, au lieu d’une durée légale de 35 heures pour tous.",
+   "pros": "Chaque entreprise s’adapte à son activité, avec l’accord des salariés.",
+   "cons": "Les salariés ont moins de poids pour négocier, et peuvent perdre des heures majorées."
+  },
+  "idee-chomage": {
+   "meaning": "Il faudrait avoir travaillé plus longtemps pour toucher le chômage, ou l’allocation durerait moins longtemps.",
+   "pros": "Cela pousse à reprendre un emploi plus vite et réduit les dépenses.",
+   "cons": "Des personnes se retrouvent sans revenu alors qu’elles cherchent du travail."
+  },
+  "idee-retraites-prix": {
+   "meaning": "Quand les prix augmentent de 2 %, toutes les pensions augmenteraient aussi de 2 %, petites et grandes.",
+   "pros": "Aucun retraité ne perd de pouvoir d’achat.",
+   "cons": "C’est très cher, et les plus grosses pensions pourraient faire un effort."
+  },
+  "idee-regle-or": {
+   "meaning": "La Constitution interdirait à l’État de dépenser beaucoup plus qu’il ne gagne. C’est parfois appelé la « règle d’or ».",
+   "pros": "La dette cesse d’augmenter et les gouvernements doivent choisir.",
+   "cons": "En temps de crise, l’État a besoin de pouvoir dépenser davantage."
+  },
+  "idee-carburants": {
+   "meaning": "L’essence et le gazole coûteraient moins cher, car une bonne part du prix vient des taxes.",
+   "pros": "Ceux qui ont besoin de leur voiture gagnent du pouvoir d’achat.",
+   "cons": "L’État perd beaucoup d’argent, et rouler au pétrole est encouragé."
+  },
+  "idee-agences": {
+   "meaning": "L’État a créé de nombreuses agences spécialisées, comme celles de l’énergie ou de la culture. Beaucoup fermeraient.",
+   "pros": "Moins de structures, c’est moins de frais et des décisions plus claires.",
+   "cons": "Leur travail reste à faire : le supprimer peut coûter en qualité."
+  },
+  "idee-achats-francais": {
+   "meaning": "Quand l’État ou une mairie achète, par exemple des repas ou des uniformes, les entreprises françaises passeraient en premier.",
+   "pros": "L’argent public soutient les emplois en France.",
+   "cons": "Les achats peuvent coûter plus cher, et les règles européennes le limitent."
+  },
+  "idee-autoroutes": {
+   "meaning": "L’État reprendrait les autoroutes, aujourd’hui confiées à des sociétés privées qui encaissent les péages.",
+   "pros": "Les bénéfices reviennent à l’État, qui peut baisser les péages.",
+   "cons": "Racheter les contrats avant leur fin coûterait très cher."
+  },
+  "idee-echelon": {
+   "meaning": "On retirerait un niveau d’administration locale, par exemple le département ou la région.",
+   "pros": "Il y a moins d’élus, moins de doublons, et on sait qui décide.",
+   "cons": "Les services s’éloignent des habitants, surtout à la campagne."
+  },
+  "idee-nouvelle-republique": {
+   "meaning": "La Ve République date de 1958. On écrirait de nouvelles règles, souvent avec moins de pouvoir pour le président.",
+   "pros": "Les règles actuelles donnent trop de pouvoir à une seule personne.",
+   "cons": "Elles ont tenu longtemps et assurent la stabilité du pays."
+  },
+  "idee-primaute": {
+   "meaning": "Si une règle européenne contredit la Constitution, c’est clairement la Constitution qui gagnerait.",
+   "pros": "Les Français gardent le dernier mot sur leurs lois.",
+   "cons": "Si chaque pays fait pareil, les règles communes ne tiennent plus."
+  },
+  "idee-frexit": {
+   "meaning": "La France ne ferait plus partie de l’Union, comme le Royaume-Uni depuis 2020.",
+   "pros": "Elle reprend le contrôle de ses lois, de son budget et de ses frontières.",
+   "cons": "Le commerce, l’euro et la liberté de circuler sont remis en cause."
+  },
+  "idee-otan": {
+   "meaning": "L’Otan est une alliance militaire de pays d’Europe et d’Amérique du Nord. La France n’en ferait plus partie.",
+   "pros": "La France décide seule de ses guerres et de sa défense.",
+   "cons": "Elle perd des alliés qui s’engagent à l’aider en cas d’attaque."
+  },
+  "idee-budget-europeen": {
+   "meaning": "La France verserait moins d’argent chaque année au budget commun de l’Union européenne.",
+   "pros": "Elle verse plus qu’elle ne reçoit : l’argent peut servir ici.",
+   "cons": "Les aides européennes, surtout agricoles, peuvent baisser aussi."
+  },
+  "idee-prestations": {
+   "meaning": "Un étranger devrait vivre en France depuis cinq ans pour avoir droit à certaines aides, même s’il est en règle.",
+   "pros": "Les aides vont d’abord à ceux qui contribuent depuis longtemps.",
+   "cons": "Des personnes en règle, qui travaillent et cotisent, tombent dans la pauvreté."
+  },
+  "idee-ame": {
+   "meaning": "Les étrangers sans papiers n’auraient plus leurs soins remboursés par l’État.",
+   "pros": "C’est une dépense en moins et un signal contre l’immigration irrégulière.",
+   "cons": "Les malades se soignent trop tard : c’est plus grave et plus cher."
+  },
+  "idee-asile": {
+   "meaning": "Une personne qui fuit son pays déposerait sa demande depuis l’étranger, et ne viendrait que si la réponse est oui.",
+   "pros": "Moins de personnes risquent leur vie en route ou restent après un refus.",
+   "cons": "Les personnes en danger ne peuvent pas toujours attendre dans un autre pays."
+  },
+  "idee-quotas": {
+   "meaning": "Chaque année, on fixerait combien d’étrangers peuvent venir s’installer, par exemple pour travailler.",
+   "pros": "Le pays choisit et adapte les arrivées à ses besoins.",
+   "cons": "Le droit d’asile et la vie de famille ne se comptent pas en quotas."
+  },
+  "idee-expulsions": {
+   "meaning": "Tout étranger condamné par la justice devrait quitter la France après sa peine.",
+   "pros": "Celui qui ne respecte pas la loi perd le droit de rester.",
+   "cons": "Certains ont toute leur vie et leurs enfants ici : le juge doit pouvoir en tenir compte."
+  },
+  "idee-mineurs": {
+   "meaning": "Pour des faits violents, un adolescent pourrait recevoir une peine aussi lourde qu’un majeur.",
+   "pros": "Des faits graves méritent une réponse ferme, même à 16 ans.",
+   "cons": "Un jeune peut changer : l’éducation évite mieux la récidive que la prison."
+  },
+  "idee-police-proximite": {
+   "meaning": "Des policiers seraient affectés durablement à un quartier, à pied, pour connaître les habitants.",
+   "pros": "La confiance revient et les problèmes sont repérés plus tôt.",
+   "cons": "Cela mobilise beaucoup d’agents, au détriment des enquêtes et des interventions."
+  },
+  "idee-examen-sixieme": {
+   "meaning": "Les élèves de CM2 passeraient une épreuve pour montrer qu’ils ont le niveau du collège.",
+   "pros": "On repère et on aide ceux qui ne savent pas assez bien lire ou compter.",
+   "cons": "À 10 ans, un échec peut décourager et mettre une étiquette."
+  },
+  "idee-classes": {
+   "meaning": "Il y aurait moins d’élèves par professeur, à l’école, au collège ou au lycée.",
+   "pros": "Les professeurs ont plus de temps pour chacun, surtout les plus fragiles.",
+   "cons": "Il faut recruter beaucoup, alors que les candidats manquent."
+  },
+  "idee-universite": {
+   "meaning": "Chaque université fixerait ses critères et accepterait ou refuserait les dossiers.",
+   "pros": "Les étudiants sont mieux orientés et échouent moins.",
+   "cons": "Des bacheliers se retrouvent sans place, surtout les moins aidés."
+  },
+  "idee-soins-100": {
+   "meaning": "La Sécurité sociale paierait tout ce qu’un médecin prescrit. Il ne resterait rien pour toi ou ta mutuelle.",
+   "pros": "Plus personne ne renonce à se soigner pour une question d’argent.",
+   "cons": "La Sécurité sociale doit trouver beaucoup d’argent en plus."
+  },
+  "idee-ars": {
+   "meaning": "Ces agences décident par exemple de l’ouverture d’un service d’hôpital. Leurs missions iraient à d’autres, comme le préfet.",
+   "pros": "Il y a moins de paperasse, et les soignants et élus décident plus vite.",
+   "cons": "Il faut bien quelqu’un pour coordonner les soins dans une région."
+  },
+  "idee-airbnb": {
+   "meaning": "Un propriétaire aurait moins de droits pour louer son logement à des vacanciers pour de courtes durées.",
+   "pros": "Des logements reviennent aux habitants, dans les villes où il en manque.",
+   "cons": "Des propriétaires et des commerces perdent un revenu utile."
+  },
+  "idee-logements-sociaux": {
+   "meaning": "L’État et les villes bâtiraient plus de logements aux loyers modérés, réservés à ceux dont les revenus sont limités.",
+   "pros": "Des millions de familles attendent un logement abordable.",
+   "cons": "C’est cher, et il faut du terrain là où les gens veulent vivre."
+  },
+  "idee-marche-electricite": {
+   "meaning": "La France fixerait elle-même le prix de son électricité, sans dépendre du prix du gaz en Europe.",
+   "pros": "Les factures reflètent le coût de l’électricité produite en France.",
+   "cons": "Le pays peut manquer de courant en hiver sans ses voisins, ou vendre moins le sien."
+  },
+  "idee-voiture-electrique": {
+   "meaning": "L’État donnerait plus d’argent, ou à plus de monde, pour passer à une voiture sans essence.",
+   "pros": "Le climat y gagne, et rouler coûte moins cher au quotidien.",
+   "cons": "Cela coûte cher à l’État et aide parfois des ménages déjà aisés."
+  },
+  "idee-prix-planchers": {
+   "meaning": "Un produit ne pourrait pas être acheté à l’agriculteur moins cher que ce qu’il lui coûte à produire.",
+   "pros": "Les agriculteurs vivent enfin de leur travail.",
+   "cons": "Les prix peuvent monter en magasin, et les acheteurs se tourner vers l’étranger."
+  },
+  "idee-reserves-eau": {
+   "meaning": "On construirait plus de bassins qui stockent l’eau en hiver pour arroser les champs en été.",
+   "pros": "Les récoltes résistent aux sécheresses, de plus en plus fréquentes.",
+   "cons": "L’eau est gardée pour quelques cultures, au détriment des rivières."
+  },
+  "idee-elevage-intensif": {
+   "meaning": "Les élevages où beaucoup d’animaux vivent enfermés, sur peu de place, ne seraient plus permis.",
+   "pros": "Les animaux souffrent moins et l’eau est moins polluée.",
+   "cons": "La viande et les œufs coûtent plus cher, et peuvent venir d’autres pays."
+  },
+  "idee-signes-religieux": {
+   "meaning": "Porter un signe religieux visible, comme un voile, une kippa ou une grande croix, serait interdit dans plus d’endroits.",
+   "pros": "L’espace commun reste neutre et chacun s’y sent égal.",
+   "cons": "Chacun est libre de montrer sa religion tant qu’il ne gêne personne."
+  },
+  "idee-familles": {
+   "meaning": "Les familles recevraient plus d’argent, ou plus tôt, par exemple dès le premier enfant.",
+   "pros": "Élever un enfant coûte cher, et les naissances baissent.",
+   "cons": "Cela coûte beaucoup, et l’argent seul ne décide pas d’avoir un enfant."
+  },
+  "mesure-gabriel-attal-retraites": {
+   "meaning": "Tu partirais quand tu veux, à condition d’avoir assez cotisé. Moins tu as travaillé, plus la pension serait petite.",
+   "pros": "Chacun décide selon sa santé, son métier et ses envies.",
+   "cons": "Ceux qui ont commencé tard ou connu le chômage auraient de petites pensions."
+  },
+  "mesure-gabriel-attal-sante": {
+   "meaning": "Un assistant médical accueille les patients, remplit les papiers ou prend la tension, pour aider le médecin.",
+   "pros": "Chaque médecin peut recevoir plus de patients.",
+   "cons": "Cela ne remplace pas les médecins qui manquent, et il faut payer ces postes."
+  },
+  "mesure-gabriel-attal-institutions": {
+   "meaning": "Un jour par an, les Français voteraient sur plusieurs grandes questions, en plus des élections habituelles.",
+   "pros": "Les citoyens sont consultés souvent, sur des sujets précis.",
+   "cons": "Trop de votes peuvent lasser, et chaque question demande du temps pour comprendre."
+  },
+  "mesure-gabriel-attal-logement": {
+   "meaning": "Une banque de l’État aiderait à financer l’achat ou la construction de logements.",
+   "pros": "Des familles refusées par les banques pourraient devenir propriétaires.",
+   "cons": "L’État prend des risques avec l’argent public, et les prix peuvent monter."
+  },
+  "mesure-gabriel-attal-agriculture": {
+   "meaning": "Il serait plus facile de reprendre une ferme ou de se lancer.",
+   "pros": "Beaucoup d’agriculteurs partent bientôt à la retraite, il faut les remplacer.",
+   "cons": "Aider à s’installer ne suffit pas si le métier ne fait pas vivre."
+  },
+  "mesure-gabriel-attal-societe": {
+   "meaning": "Un enfant ne pourrait pas ouvrir de compte sur TikTok, Instagram ou Snapchat avant ses 15 ans.",
+   "pros": "Le sommeil, l’attention et la santé mentale des enfants sont protégés.",
+   "cons": "C’est difficile à contrôler, et il faut vérifier l’âge de tout le monde."
+  },
+  "mesure-bruno-retailleau-retraites": {
+   "meaning": "Le taux plein, c’est la retraite sans réduction. Avec 43 ans de cotisations, on pourrait l’avoir à 63 ans.",
+   "pros": "Ceux qui ont commencé jeunes ne travaillent pas plus que les autres.",
+   "cons": "Partir plus tôt coûte de l’argent au système."
+  },
+  "mesure-bruno-retailleau-travail": {
+   "meaning": "Pour les heures faites en plus, le salarié toucherait plus, car rien ne serait retiré pour la Sécurité sociale.",
+   "pros": "Celui qui travaille davantage gagne vraiment plus.",
+   "cons": "Il y aurait moins d’argent pour la santé et les retraites, et moins d’embauches."
+  },
+  "mesure-bruno-retailleau-ecole": {
+   "meaning": "Chaque école déciderait davantage elle-même, au lieu de suivre les mêmes règles partout.",
+   "pros": "L’équipe sur place sait ce dont ses élèves ont besoin.",
+   "cons": "Les écarts entre écoles pourraient se creuser."
+  },
+  "mesure-bruno-retailleau-energie": {
+   "meaning": "On garderait les réacteurs déjà construits au lieu de les fermer quand ils vieillissent.",
+   "pros": "C’est moins cher que d’en construire, et cela émet peu de CO2.",
+   "cons": "Des réacteurs plus vieux demandent plus de travaux et de surveillance."
+  },
+  "mesure-bruno-retailleau-institutions": {
+   "meaning": "Le président pourrait poser aux Français des questions qui ne peuvent pas être soumises à un référendum aujourd’hui.",
+   "pros": "Aucun grand sujet n’échappe au vote des citoyens.",
+   "cons": "Des droits protégés aujourd’hui pourraient dépendre d’un seul vote."
+  },
+  "mesure-bruno-retailleau-logement": {
+   "meaning": "Chaque logement neuf rapporterait de l’argent à la commune, pour payer les écoles et les routes en plus.",
+   "pros": "Les maires ont une vraie raison d’accepter de construire.",
+   "cons": "L’argent pris sur la TVA manquera dans le budget de l’État."
+  },
+  "mesure-bruno-retailleau-agriculture": {
+   "meaning": "Cet office surveille la nature : espèces protégées, eau, chasse. Il disparaîtrait et d’autres reprendraient ses missions.",
+   "pros": "Les agriculteurs et les chasseurs ont un seul interlocuteur sur le terrain.",
+   "cons": "La nature perd des spécialistes, difficiles à remplacer."
+  },
+  "mesure-bruno-retailleau-societe": {
+   "meaning": "L’aide aux familles doublerait à partir du troisième enfant.",
+   "pros": "Élever trois enfants coûte cher, et le pays a besoin de naissances.",
+   "cons": "C’est une grosse dépense, et les familles d’un ou deux enfants gagnent moins."
+  },
+  "mesure-david-lisnard-travail": {
+   "meaning": "Tout le monde serait embauché avec le même contrat. Plus on reste longtemps, plus on est indemnisé en cas de départ.",
+   "pros": "Il n’y aurait plus d’un côté des emplois sûrs, de l’autre des emplois précaires.",
+   "cons": "Le nouveau contrat protégerait moins bien que le CDI actuel."
+  },
+  "mesure-david-lisnard-ecole": {
+   "meaning": "Chaque élève aurait la même somme d’argent public, que l’école choisie soit publique ou privée.",
+   "pros": "Toutes les familles peuvent choisir, pas seulement les plus aisées.",
+   "cons": "L’école publique perd des moyens, et le tri entre élèves augmente."
+  },
+  "mesure-david-lisnard-securite": {
+   "meaning": "Les policiers passeraient plus de temps dehors et moins à remplir des dossiers.",
+   "pros": "On les voit davantage, et ils interviennent plus vite.",
+   "cons": "Les enquêtes et les plaintes demandent aussi du temps au bureau."
+  },
+  "mesure-david-lisnard-institutions": {
+   "meaning": "Le Parlement voterait des lois courtes. Les détails seraient décidés par le gouvernement ou les élus locaux.",
+   "pros": "Les textes sont plus clairs et s’adaptent au terrain.",
+   "cons": "Les députés contrôlent moins ce qui est vraiment appliqué."
+  },
+  "mesure-david-lisnard-europe": {
+   "meaning": "Si une règle européenne ou internationale empêche une décision française, les Français voteraient pour trancher.",
+   "pros": "Le peuple a le dernier mot, pas des juges ou d’autres pays.",
+   "cons": "Ne plus suivre un accord signé peut isoler la France et avoir un coût."
+  },
+  "mesure-david-lisnard-agriculture": {
+   "meaning": "Les bonnes années, un agriculteur mettrait de l’argent de côté sans impôt, pour l’utiliser après une sécheresse ou un gel.",
+   "pros": "Il est plus autonome et dépend moins des aides d’urgence.",
+   "cons": "Ceux qui gagnent trop peu ne peuvent rien mettre de côté."
+  },
+  "mesure-dominique-de-villepin-retraites": {
+   "meaning": "La retraite aurait trois parties : une somme de base pour tous, des points gagnés en travaillant, et de l’argent placé.",
+   "pros": "Le système est le même pour tous, avec un minimum garanti.",
+   "cons": "Une partie dépend des placements, donc de la Bourse."
+  },
+  "mesure-dominique-de-villepin-travail": {
+   "meaning": "Quand tu perds ou quittes ton travail, un seul service te verserait un revenu et te formerait.",
+   "pros": "Changer de métier fait moins peur, et tout est au même endroit.",
+   "cons": "Réunir plusieurs organismes est long et peut coûter cher."
+  },
+  "mesure-dominique-de-villepin-sante": {
+   "meaning": "On financerait plus de bilans, de dépistages et de conseils, avant que les gens tombent malades.",
+   "pros": "Mieux vaut prévenir : c’est moins de souffrance et moins de dépenses.",
+   "cons": "Les effets mettent des années, alors que les hôpitaux manquent déjà de moyens."
+  },
+  "mesure-dominique-de-villepin-securite": {
+   "meaning": "Des équipes de police spécialisées dans le trafic de drogue s’installeraient longtemps au même endroit.",
+   "pros": "Rester sur place gêne plus les trafiquants que des opérations courtes.",
+   "cons": "Le trafic peut se déplacer ailleurs, et la demande de drogue reste."
+  },
+  "mesure-dominique-de-villepin-immigration": {
+   "meaning": "La France accorderait plus ou moins de visas à un pays, selon qu’il accepte de reprendre ses ressortissants expulsés.",
+   "pros": "Sans l’accord du pays d’origine, beaucoup d’expulsions sont impossibles.",
+   "cons": "Des étudiants et des familles paient pour le refus de leur gouvernement."
+  },
+  "mesure-dominique-de-villepin-budget": {
+   "meaning": "Le pays dépenserait à peu près ce qu’il gagne, pour arrêter d’emprunter toujours plus.",
+   "pros": "La dette coûte cher, et ce sont les prochaines générations qui la paieront.",
+   "cons": "Il faudrait couper dans les services publics ou augmenter les impôts."
+  },
+  "mesure-dominique-de-villepin-logement": {
+   "meaning": "On bâtirait beaucoup plus de maisons et d’immeubles, pour louer ou acheter.",
+   "pros": "Plus il y a de logements, plus il est facile et moins cher de se loger.",
+   "cons": "Cela demande de l’argent et des terrains, et peut abîmer la nature."
+  },
+  "mesure-edouard-philippe-sante": {
+   "meaning": "Les médecins iraient travailler quelques jours par an là où il n’y en a pas assez.",
+   "pros": "Les habitants ont enfin des consultations près de chez eux.",
+   "cons": "Ce n’est pas un suivi régulier, et leurs patients habituels attendent."
+  },
+  "mesure-edouard-philippe-securite": {
+   "meaning": "La police aurait pendant un moment plus de pouvoirs là où les trafics de drogue sont les plus forts.",
+   "pros": "Les réseaux sont puissants, il faut des moyens exceptionnels.",
+   "cons": "Cela réduit les libertés de tous les habitants du quartier."
+  },
+  "mesure-edouard-philippe-immigration": {
+   "meaning": "Moins d’étrangers auraient le droit de venir vivre, travailler ou étudier en France.",
+   "pros": "Il serait plus facile de loger et d’intégrer ceux qui sont là.",
+   "cons": "Des métiers manquent de bras, et des familles seraient séparées."
+  },
+  "mesure-edouard-philippe-logement": {
+   "meaning": "Les « frais de notaire » sont surtout des taxes, payées à l’achat d’un logement. Les jeunes acheteurs n’en paieraient plus.",
+   "pros": "Acheter son premier logement demande moins d’argent d’avance.",
+   "cons": "Les départements perdent une recette, et les vendeurs peuvent monter leurs prix."
+  },
+  "mesure-edouard-philippe-agriculture": {
+   "meaning": "Les agriculteurs auraient moins de règles françaises à respecter.",
+   "pros": "Leurs voisins européens ont moins de contraintes et vendent moins cher.",
+   "cons": "Ces règles protègent aussi l’eau, les sols et la santé."
+  },
+  "mesure-edouard-philippe-societe": {
+   "meaning": "Les parents d’un seul enfant toucheraient aussi une aide chaque mois.",
+   "pros": "C’est au premier enfant qu’on a le plus de dépenses nouvelles.",
+   "cons": "Cela coûte cher, et il faudrait trouver l’argent ailleurs."
+  },
+  "mesure-jean-luc-melenchon-retraites": {
+   "meaning": "On pourrait arrêter de travailler plus tôt et toucher sa retraite.",
+   "pros": "Après une longue vie de travail, on a droit à du repos en bonne santé.",
+   "cons": "Il faudrait payer plus de pensions avec moins de personnes au travail."
+  },
+  "mesure-jean-luc-melenchon-ecole": {
+   "meaning": "L’école est déjà gratuite, mais pas la cantine, le bus ou les cahiers. Tout cela serait payé par l’argent public.",
+   "pros": "Chaque enfant part avec les mêmes chances, quel que soit le revenu.",
+   "cons": "On paie aussi pour des familles qui en ont les moyens."
+  },
+  "mesure-jean-luc-melenchon-immigration": {
+   "meaning": "Un étranger en règle recevrait plus souvent une carte de dix ans, au lieu d’un titre à refaire chaque année ou presque.",
+   "pros": "On peut louer, travailler et construire sa vie sans crainte ni files d’attente.",
+   "cons": "L’État vérifie moins souvent que les conditions sont toujours remplies."
+  },
+  "mesure-jean-luc-melenchon-energie": {
+   "meaning": "Toute l’énergie viendrait du soleil, du vent, de l’eau ou du bois, sans pétrole, sans gaz, et à terme sans nucléaire.",
+   "pros": "Ces énergies ne s’épuisent pas et réchauffent très peu le climat.",
+   "cons": "Il en faut énormément, et le soleil et le vent ne sont pas toujours là."
+  },
+  "mesure-jean-luc-melenchon-budget": {
+   "meaning": "L’impôt sur le revenu est découpé en tranches, chacune avec son taux. Il y en aurait plus, avec des marches plus douces.",
+   "pros": "L’effort suit mieux le revenu réel de chacun.",
+   "cons": "Les plus hauts revenus paient plus, et peuvent partir ou travailler moins."
+  },
+  "mesure-jean-luc-melenchon-logement": {
+   "meaning": "Chaque personne qui dort dehors aurait un hébergement, sans devoir remplir de conditions.",
+   "pros": "Personne ne devrait vivre à la rue dans un pays riche.",
+   "cons": "Il faut beaucoup de places et d’argent, et certains craignent un appel d’air."
+  },
+  "mesure-jean-luc-melenchon-agriculture": {
+   "meaning": "La France produirait chez elle plus de ce qu’elle mange, avec beaucoup plus de paysans.",
+   "pros": "On dépend moins de l’étranger et on fait vivre les campagnes.",
+   "cons": "Il faut trouver ces travailleurs, et la nourriture peut coûter plus cher."
+  },
+  "mesure-jean-luc-melenchon-societe": {
+   "meaning": "L’AAH est l’aide versée aux adultes qu’un handicap empêche de travailler normalement. Elle monterait au niveau du salaire minimum.",
+   "pros": "Vivre avec un handicap coûte cher : c’est une question de dignité.",
+   "cons": "La dépense est très forte, et l’écart avec un petit salaire disparaît."
+  },
+  "mesure-juan-branco-retraites": {
+   "meaning": "Fonctionnaires, salariés du privé, régimes spéciaux : tout le monde aurait les mêmes règles de retraite.",
+   "pros": "À travail égal, chacun a les mêmes droits.",
+   "cons": "Certains métiers ont des règles à part parce qu’ils sont plus durs."
+  },
+  "mesure-juan-branco-sante": {
+   "meaning": "Un seul système public paierait tous les soins. Il n’y aurait plus besoin de mutuelle, ni de supplément chez le médecin.",
+   "pros": "Tout le monde est soigné pareil, sans avancer d’argent.",
+   "cons": "Il faut beaucoup d’argent public en plus, et le choix se réduit."
+  },
+  "mesure-juan-branco-ecole": {
+   "meaning": "Il y aurait plus d’argent pour les laboratoires et les chercheurs.",
+   "pros": "Les découvertes d’aujourd’hui font les emplois et les médicaments de demain.",
+   "cons": "C’est une grosse dépense, et les résultats arrivent dans longtemps."
+  },
+  "mesure-juan-branco-securite": {
+   "meaning": "Des citoyens tirés au sort jugeraient de nouveau aux côtés des magistrats.",
+   "pros": "La justice est rendue avec le peuple, pas seulement par des professionnels.",
+   "cons": "Les procès sont plus longs, et les victimes attendent davantage."
+  },
+  "mesure-juan-branco-energie": {
+   "meaning": "Le réseau qui amène le courant chez toi deviendrait entièrement public. Les premiers kilowattheures seraient garantis à tous.",
+   "pros": "L’énergie est un besoin vital, pas un produit comme un autre.",
+   "cons": "Le rachat coûte cher, et les gros consommateurs paient plus."
+  },
+  "mesure-juan-branco-budget": {
+   "meaning": "On supprimerait un très grand nombre de petites taxes et cotisations, avec des dépenses publiques en baisse.",
+   "pros": "C’est plus simple, et les gens comme les entreprises gardent leur argent.",
+   "cons": "Il faut supprimer des services ou des aides en face."
+  },
+  "mesure-juan-branco-logement": {
+   "meaning": "Un propriétaire devrait signaler un logement resté vide depuis plus d’un an, sinon il paierait une amende.",
+   "pros": "On sait enfin où sont les logements qui pourraient servir.",
+   "cons": "C’est une contrainte de plus, et un logement est parfois vide pour de bonnes raisons."
+  },
+  "mesure-juan-branco-agriculture": {
+   "meaning": "Les agriculteurs endettés n’auraient plus à rembourser pendant un temps, pour pouvoir souffler.",
+   "pros": "Beaucoup sont étranglés par leurs emprunts et songent à arrêter.",
+   "cons": "Quelqu’un doit payer à leur place, et les banques prêteront peut-être moins."
+  },
+  "mesure-juan-branco-societe": {
+   "meaning": "L’administration calculerait tes droits et te verserait l’argent sans dossier à remplir.",
+   "pros": "Beaucoup de gens ne demandent pas les aides auxquelles ils ont droit.",
+   "cons": "Cela coûterait plus cher, et une erreur de calcul serait à rembourser."
+  },
+  "mesure-marine-le-pen-retraites": {
+   "meaning": "Un trimestre, c’est trois mois de cotisation. Il en faudrait 160, soit 40 ans, pour une pension sans réduction.",
+   "pros": "40 ans suffisent : c’est moins que les 43 ans prévus aujourd’hui.",
+   "cons": "Ceux qui ont eu des périodes sans travail peuvent perdre jusqu’à la moitié."
+  },
+  "mesure-marine-le-pen-travail": {
+   "meaning": "Il y aurait plus de contrôles contre le travail non déclaré et contre les entreprises qui contournent les règles.",
+   "pros": "Les patrons honnêtes ne sont plus désavantagés, et les salariés sont protégés.",
+   "cons": "Les contrôles prennent du temps aux entreprises qui respectent la loi."
+  },
+  "mesure-marine-le-pen-securite": {
+   "meaning": "Un jeune violent pourrait passer quelques jours ou semaines en détention, très vite après les faits.",
+   "pros": "Une sanction rapide et courte marque plus qu’une peine lointaine.",
+   "cons": "Même courte, la prison peut mettre un jeune au contact de délinquants."
+  },
+  "mesure-marine-le-pen-immigration": {
+   "meaning": "On pourrait te demander tes papiers en passant d’un pays voisin à la France, et refuser l’entrée à certains.",
+   "pros": "On sait mieux qui entre, et on arrête plus de trafics.",
+   "cons": "Cela crée des bouchons, surtout pour ceux qui travaillent de l’autre côté."
+  },
+  "mesure-marine-le-pen-energie": {
+   "meaning": "La TVA est la taxe comprise dans presque tous les prix. Elle serait bien plus basse sur l’essence, le gaz et l’électricité.",
+   "pros": "Tout le monde y gagne chaque mois, surtout ceux qui se chauffent et roulent beaucoup.",
+   "cons": "L’État perd des milliards, et les plus aisés en profitent aussi."
+  },
+  "mesure-marine-le-pen-budget": {
+   "meaning": "L’État, les communes et la Sécurité sociale dépenseraient moins d’argent.",
+   "pros": "On pourrait baisser la dette et les impôts, et supprimer les gaspillages.",
+   "cons": "Il y aurait moins de moyens pour les hôpitaux, les écoles ou les aides."
+  },
+  "mesure-marine-le-pen-societe": {
+   "meaning": "Ce service protège les enfants en danger. Il aiderait plus les parents, et confierait l’enfant à un proche quand c’est possible.",
+   "pros": "Rester près de sa famille est souvent mieux pour un enfant.",
+   "cons": "Dans certains cas, l’enfant doit être éloigné vite de ses proches."
+  },
+  "mesure-natacha-polony-sante": {
+   "meaning": "Les jeunes médecins de certaines spécialités devraient travailler trois ans là où l’on en manque.",
+   "pros": "Les études sont payées par tous : il est juste de rendre service.",
+   "cons": "Imposer un lieu peut décourager les étudiants ou les faire partir à l’étranger."
+  },
+  "mesure-natacha-polony-ecole": {
+   "meaning": "Au lieu d’un grand examen, l’élève validerait des niveaux, matière par matière, tout au long de sa scolarité.",
+   "pros": "Chacun avance à son rythme et montre ce qu’il sait vraiment faire.",
+   "cons": "Le bac est un repère commun que tout le monde connaît."
+  },
+  "mesure-natacha-polony-agriculture": {
+   "meaning": "Un agriculteur à temps plein gagnerait au moins autant que le salaire minimum.",
+   "pros": "Ils travaillent beaucoup, et certains gagnent moins que le Smic.",
+   "cons": "On ne sait pas qui paierait : l’État, les magasins ou les clients."
+  },
+  "mesure-natacha-polony-societe": {
+   "meaning": "Si aucune crèche ni assistante maternelle n’est disponible, les parents pourraient exiger une solution.",
+   "pros": "Les parents, surtout les mères, peuvent reprendre leur travail.",
+   "cons": "Un droit ne crée pas de places : il manque déjà des professionnels."
+  },
+  "mesure-olivier-becht-travail": {
+   "meaning": "Ton contrat de travail te suivrait toute ta carrière, même si tu changes d’employeur.",
+   "pros": "On change de travail sans perdre ses droits ni sa sécurité.",
+   "cons": "C’est compliqué à organiser, et on ne sait pas bien qui paierait entre deux emplois."
+  },
+  "mesure-olivier-becht-sante": {
+   "meaning": "Une visite chez le médecin de famille coûterait plus cher, avec une grande partie remboursée.",
+   "pros": "Mieux payer ces médecins peut attirer des jeunes vers ce métier.",
+   "cons": "La Sécurité sociale et les mutuelles paient plus, donc nous tous."
+  },
+  "mesure-olivier-becht-immigration": {
+   "meaning": "L’asile protège ceux qui fuient un danger. Il serait accordé pour un temps, et à un nombre limité de personnes par an.",
+   "pros": "Le pays garde la maîtrise, et chacun rentre quand le danger est passé.",
+   "cons": "On ne peut pas refuser une personne en danger parce qu’un plafond est atteint."
+  },
+  "mesure-olivier-becht-energie": {
+   "meaning": "Le pays ne rejetterait pas plus de gaz qui réchauffent la planète que ce que les forêts et la technique absorbent.",
+   "pros": "Plus on attend, plus le réchauffement fera de dégâts.",
+   "cons": "Il faut changer vite de voiture, de chauffage et d’usines, et cela coûte cher."
+  },
+  "mesure-olivier-becht-europe": {
+   "meaning": "Quelques pays européens volontaires iraient plus loin ensemble, par exemple pour la défense ou l’économie.",
+   "pros": "À quelques-uns, on décide plus vite qu’à vingt-sept.",
+   "cons": "Cela peut diviser l’Union, et les pays perdent un peu de leur liberté."
+  },
+  "mesure-olivier-becht-logement": {
+   "meaning": "Les logements neufs devraient supporter les canicules, les tempêtes et les inondations.",
+   "pros": "Construire solide maintenant évite des dégâts et des travaux plus tard.",
+   "cons": "Construire coûtera plus cher, alors que les prix sont déjà élevés."
+  },
+  "mesure-clara-egger-retraites": {
+   "meaning": "Au lieu de laisser les députés décider seuls, on demanderait l’avis de tous sur les plus grosses réformes.",
+   "pros": "Ces choix changent la vie de tout le monde : chacun doit pouvoir décider.",
+   "cons": "Répondre par oui ou non est trop simple pour des sujets compliqués."
+  },
+  "mesure-clara-egger-sante": {
+   "meaning": "L’État publierait souvent des chiffres clairs : attente aux urgences, délais de rendez-vous, nombre de soignants.",
+   "pros": "On voit ce qui marche et on peut demander des comptes.",
+   "cons": "Publier des chiffres ne soigne personne et prend du temps aux équipes."
+  },
+  "mesure-clara-egger-ecole": {
+   "meaning": "On verrait clairement ce qui marche ou non à l’école, chiffres à l’appui.",
+   "pros": "On ne peut améliorer que ce qu’on mesure.",
+   "cons": "Des chiffres ne disent pas tout de ce que vivent les élèves."
+  },
+  "mesure-clara-egger-securite": {
+   "meaning": "Les citoyens pourraient voter pour dire ce que la police doit faire en priorité.",
+   "pros": "La police sert les habitants : à eux de fixer ses priorités.",
+   "cons": "Elle doit aussi protéger ceux qui sont minoritaires ou peu entendus."
+  },
+  "mesure-clara-egger-budget": {
+   "meaning": "Chaque année, les Français diraient oui ou non au budget de l’État, et à un éventuel déficit.",
+   "pros": "C’est leur argent : ils contrôlent comment il est dépensé.",
+   "cons": "Un budget est très technique, et un refus peut bloquer le pays."
+  },
+  "mesure-clara-egger-europe": {
+   "meaning": "Un accord important avec d’autres pays ne serait valable qu’après un vote des Français.",
+   "pros": "On n’engage pas le pays pour des années sans lui demander.",
+   "cons": "Négocier devient difficile si chaque accord peut être rejeté."
+  },
+  "mesure-nicolas-dupont-aignan-retraites": {
+   "meaning": "On ne toucherait plus aux règles actuelles de la retraite, ni pour les durcir, ni pour les assouplir.",
+   "pros": "Les gens peuvent prévoir, après des années de réformes.",
+   "cons": "Le système reste en déficit s’il ne change pas."
+  },
+  "mesure-nicolas-dupont-aignan-sante": {
+   "meaning": "Les facultés formeraient bien plus d’étudiants en médecine.",
+   "pros": "Trop de gens n’ont pas de médecin près de chez eux.",
+   "cons": "Il faut dix ans pour former un médecin, et assez de professeurs et de stages."
+  },
+  "mesure-nicolas-dupont-aignan-ecole": {
+   "meaning": "Tous les élèves porteraient la même tenue, et vouvoieraient les professeurs.",
+   "pros": "Les différences de vêtements se voient moins, et le respect revient.",
+   "cons": "Cela ne change pas le niveau, et coûte aux familles ou aux mairies."
+  },
+  "mesure-nicolas-dupont-aignan-securite": {
+   "meaning": "Des soldats surveilleraient les frontières à la place de policiers et de gendarmes.",
+   "pros": "Les policiers retournent dans les villes et les villages.",
+   "cons": "Contrôler des personnes n’est pas le métier d’un soldat."
+  },
+  "mesure-nicolas-dupont-aignan-budget": {
+   "meaning": "La TVA est la taxe comprise dans les prix. Elle tomberait à zéro sur une liste de produits de base, comme des aliments.",
+   "pros": "Les courses coûtent moins cher, surtout pour les petits budgets.",
+   "cons": "Les magasins peuvent garder une partie de la baisse, et l’État perd de l’argent."
+  },
+  "mesure-nicolas-dupont-aignan-logement": {
+   "meaning": "Ce prêt aide à acheter un premier logement sans payer d’intérêts. Il serait plus gros et remboursé plus tard.",
+   "pros": "Plus de ménages peuvent devenir propriétaires.",
+   "cons": "L’État paie les intérêts, et les prix peuvent monter."
+  },
+  "mesure-nicolas-dupont-aignan-societe": {
+   "meaning": "Une famille riche toucherait autant qu’une famille modeste.",
+   "pros": "Tous les enfants comptent autant, et chaque parent cotise.",
+   "cons": "Mieux vaut aider davantage ceux qui en ont besoin."
+  },
+  "mesure-eric-zemmour-immigration": {
+   "meaning": "Plus personne ne pourrait venir s’installer en France, même avec des papiers en règle.",
+   "pros": "Selon ses partisans, le pays n’a plus les moyens d’accueillir.",
+   "cons": "Des hôpitaux et des entreprises ont besoin de travailleurs étrangers, et des familles seraient séparées."
+  },
+  "mesure-eric-zemmour-budget": {
+   "meaning": "La CSG est prélevée sur les salaires, les retraites et les placements, pour payer la Sécurité sociale. Elle disparaîtrait.",
+   "pros": "Les salaires et les pensions nets augmentent tout de suite.",
+   "cons": "C’est l’un des impôts qui rapportent le plus : il faut remplacer cet argent."
+  },
+  "mesure-eric-zemmour-ecole": {
+   "meaning": "Depuis 1975, tous les élèves suivent le même collège. Ils seraient répartis dans des filières selon leur niveau.",
+   "pros": "Chacun avance avec des élèves de son niveau et trouve sa voie.",
+   "cons": "Trier tôt pénalise ceux qui ont démarré avec moins de chances."
+  },
+  "mesure-eric-zemmour-logement": {
+   "meaning": "Les étrangers vivant en France n’auraient plus droit aux HLM ni à plusieurs aides.",
+   "pros": "L’aide du pays irait d’abord à ses citoyens.",
+   "cons": "Ces étrangers travaillent et paient aussi des impôts ici."
+  },
+  "mesure-anasse-kazib-sante": {
+   "meaning": "L’État prendrait les cliniques et les laboratoires privés, et les salariés les dirigeraient.",
+   "pros": "La santé sert aux malades, pas aux actionnaires.",
+   "cons": "Prendre une entreprise sans accord heurte le droit de propriété et fait fuir les investisseurs."
+  },
+  "mesure-anasse-kazib-securite": {
+   "meaning": "Des unités spécialisées de la police, par exemple celles des quartiers ou des manifestations, n’existeraient plus.",
+   "pros": "Ces unités sont accusées de violences, surtout dans les quartiers populaires.",
+   "cons": "Elles interviennent lors des émeutes ou des attaques : il faut bien quelqu’un pour le faire."
+  },
+  "mesure-anasse-kazib-energie": {
+   "meaning": "L’électricité, le gaz ou le pétrole ne seraient plus gérés par des actionnaires, mais par ceux qui y travaillent.",
+   "pros": "L’énergie est un besoin de tous, pas une source de profits.",
+   "cons": "C’est contraire au droit de propriété, et diriger ces entreprises demande de lourds investissements."
+  },
+  "mesure-anasse-kazib-budget": {
+   "meaning": "Les grands groupes ne recevraient plus ni subventions ni baisses de cotisations.",
+   "pros": "L’argent public ne doit pas finir en dividendes.",
+   "cons": "Des usines et des emplois peuvent partir vers des pays qui aident plus."
+  },
+  "mesure-anasse-kazib-europe": {
+   "meaning": "Tous les soldats français envoyés dans d’autres pays rentreraient.",
+   "pros": "La France n’a pas à faire la guerre ailleurs.",
+   "cons": "Elle aide aussi des pays alliés qui l’ont demandé."
+  },
+  "mesure-anasse-kazib-societe": {
+   "meaning": "L’avortement est déjà remboursé. L’accès serait plus simple et entièrement gratuit, comme la PMA, qui aide à avoir un enfant.",
+   "pros": "Chacune et chacun décide pour son corps, sans barrière d’argent.",
+   "cons": "Certains veulent des conditions, par conviction ou pour limiter la dépense."
+  },
+  "mesure-raphael-glucksmann-energie": {
+   "meaning": "L’État paierait davantage pour polluer moins et pour se protéger des canicules ou des inondations.",
+   "pros": "Agir maintenant coûte moins cher que réparer plus tard.",
+   "cons": "Cet argent manquerait ailleurs ou augmenterait la dette."
+  },
+  "mesure-raphael-glucksmann-institutions": {
+   "meaning": "Le premier article de la Constitution, qui définit la France, parlerait aussi d’écologie.",
+   "pros": "Toutes les lois devraient alors en tenir compte.",
+   "cons": "Les juges pourraient bloquer des projets utiles à cause d’un mot vague."
+  },
+  "mesure-raphael-glucksmann-ecole": {
+   "meaning": "Des milliers d’écoles seraient isolées et réparées chaque année, pour ne plus y avoir trop froid ou trop chaud.",
+   "pros": "Les élèves apprennent mieux, et les factures d’énergie baissent.",
+   "cons": "Les communes doivent trouver l’argent et des entreprises disponibles."
+  },
+  "mesure-raphael-glucksmann-securite": {
+   "meaning": "Il y aurait plus d’argent et d’organisation contre les incendies, les canicules ou les inondations.",
+   "pros": "Les catastrophes sont plus fréquentes et les pompiers débordés.",
+   "cons": "L’argent est limité, et un ministère de plus ne règle pas tout."
+  },
+  "mesure-raphael-glucksmann-logement": {
+   "meaning": "Une pompe à chaleur chauffe avec l’électricité en prenant la chaleur de l’air. On la paierait 1 € par jour, sans avance.",
+   "pros": "On quitte le fioul et le gaz, et la facture baisse.",
+   "cons": "Dans un logement mal isolé, elle chauffe mal, et l’État avance l’argent."
+  },
+  "mesure-raphael-glucksmann-societe": {
+   "meaning": "Des familles recevraient une somme chaque année pour payer leur électricité ou leur chauffage.",
+   "pros": "Personne ne devrait choisir entre se chauffer et manger.",
+   "cons": "Cela aide à payer sans régler la cause : les prix et les logements mal isolés."
+  },
+  "mesure-raphael-glucksmann-travail": {
+   "meaning": "Quand il fait trop chaud, les horaires ou les tâches changeraient pour protéger les salariés.",
+   "pros": "La chaleur tue, surtout sur les chantiers et dans les champs.",
+   "cons": "Arrêter un chantier ou une récolte coûte cher à l’entreprise."
+  },
+  "mesure-raphael-glucksmann-europe": {
+   "meaning": "Quand le prix du pétrole flambe, les compagnies gagnent bien plus que d’habitude. Ce surplus serait taxé dans toute l’Europe.",
+   "pros": "Ces gains viennent de la crise, pas de leur travail.",
+   "cons": "Elles peuvent investir ailleurs ou monter leurs prix."
+  },
+  "mesure-fabien-roussel-ecole": {
+   "meaning": "L’État embaucherait beaucoup plus de professeurs, pour des classes moins chargées et moins d’heures perdues.",
+   "pros": "Des élèves ont des semaines sans professeur : il faut du monde.",
+   "cons": "Des postes restent déjà vides, faute de candidats."
+  },
+  "mesure-fabien-roussel-energie": {
+   "meaning": "La France produirait deux fois plus d’électricité sans charbon ni gaz, avec du nucléaire, du soleil et du vent.",
+   "pros": "Voitures, usines et chauffage passent à l’électricité : il en faudra plus.",
+   "cons": "C’est très cher, et de nouvelles centrales mettent des années à arriver."
+  },
+  "mesure-fabien-roussel-budget": {
+   "meaning": "Le budget de l’armée n’augmenterait plus, alors qu’une hausse est prévue.",
+   "pros": "Cet argent peut aller à l’école, à la santé ou au climat.",
+   "cons": "L’armée manque de matériel alors que le monde se tend."
+  },
+  "mesure-fabien-roussel-societe": {
+   "meaning": "À travail égal, une entreprise aurait un an pour payer pareil les femmes et les hommes.",
+   "pros": "La loi existe depuis longtemps, mais les écarts restent.",
+   "cons": "Un an, c’est court, et comparer deux postes n’est pas toujours simple."
+  },
+  "mesure-xavier-bertrand-sante": {
+   "meaning": "Quand l’hôpital ou la Sécurité sociale économise, l’argent resterait pour les soins, au lieu de combler le déficit.",
+   "pros": "Les soignants ont intérêt à mieux s’organiser.",
+   "cons": "Le déficit de la Sécurité sociale, lui, ne baisse pas."
+  },
+  "mesure-xavier-bertrand-societe": {
+   "meaning": "On pourrait garder un pseudo, mais la justice retrouverait plus facilement qui se cache derrière.",
+   "pros": "Ceux qui menacent ou harcèlent doivent répondre de leurs actes.",
+   "cons": "L’anonymat protège aussi des victimes et des lanceurs d’alerte."
+  },
+  "mesure-florian-philippot-travail": {
+   "meaning": "Une entreprise d’un autre pays d’Europe peut envoyer ses salariés en France en payant les cotisations de son pays. Ce serait fini.",
+   "pros": "Les travailleurs français ne sont plus en concurrence avec des coûts plus bas.",
+   "cons": "Des Français sont aussi détachés ailleurs, et des chantiers manquent de bras."
+  },
+  "mesure-florian-philippot-ecole": {
+   "meaning": "À l’école primaire, une heure sur deux serait consacrée à lire, écrire et parler français.",
+   "pros": "Sans bien lire, on ne réussit dans aucune matière.",
+   "cons": "Il reste moins de temps pour les maths, les sciences, le sport ou l’art."
+  },
+  "mesure-florian-philippot-societe": {
+   "meaning": "Les peines seraient plus lourdes. En cas de récidive, un traitement chimique qui réduit le désir serait imposé.",
+   "pros": "Il faut tout faire pour protéger les enfants.",
+   "cons": "Un traitement imposé pose question aux médecins et ne suffit pas toujours."
+  },
+  "mesure-delphine-batho-energie": {
+   "meaning": "Plus de bâtiments utiliseraient la chaleur qui se trouve sous nos pieds.",
+   "pros": "C’est une énergie locale, disponible toute l’année et peu polluante.",
+   "cons": "Les forages coûtent cher, et tous les terrains ne s’y prêtent pas."
+  },
+  "mesure-delphine-batho-institutions": {
+   "meaning": "Un lobby défend les intérêts d’un secteur auprès des élus. Ses liens avec l’État seraient strictement limités.",
+   "pros": "Les lois doivent servir tout le monde, pas ceux qui ont les moyens d’influencer.",
+   "cons": "Les élus ont aussi besoin d’écouter ceux qui connaissent un métier."
+  },
+  "mesure-delphine-batho-budget": {
+   "meaning": "L’argent du climat serait décidé pour plusieurs années d’un coup, et non chaque année.",
+   "pros": "Les villes et les entreprises peuvent prévoir de grands travaux.",
+   "cons": "Le gouvernement suivant a moins de liberté pour changer."
+  },
+  "mesure-delphine-batho-ecole": {
+   "meaning": "Chaque élève partirait au moins une fois avec sa classe, à la mer, à la montagne ou à la campagne.",
+   "pros": "Certains enfants ne partent jamais : c’est un souvenir et un apprentissage.",
+   "cons": "Cela coûte cher et demande beaucoup aux professeurs."
+  },
+  "mesure-delphine-batho-societe": {
+   "meaning": "Les affiches et les écrans de publicité dans les rues laisseraient la place à des œuvres.",
+   "pros": "La ville est plus belle, et on pousse moins à consommer.",
+   "cons": "Les villes perdent l’argent que la publicité leur rapporte."
+  },
+  "mesure-antoine-mikolajczak-institutions": {
+   "meaning": "Le président serait élu une seule fois, pour sept ans. Au vote, on donnerait une mention à chaque candidat au lieu d’en choisir un.",
+   "pros": "Sans réélection à préparer, il pense au long terme.",
+   "cons": "Sept ans, c’est long si les électeurs sont déçus, et le vote change beaucoup."
+  },
+  "mesure-antoine-mikolajczak-securite": {
+   "meaning": "Un élu condamné pour corruption ou détournement ne pourrait plus jamais se présenter.",
+   "pros": "Celui qui trahit la confiance ne doit plus gérer l’argent public.",
+   "cons": "Une peine à vie, même pour une faute limitée, peut sembler excessive."
+  },
+  "mesure-antoine-mikolajczak-budget": {
+   "meaning": "Un seul impôt local remplacerait ceux payés sur les logements, et dépendrait des moyens de chacun.",
+   "pros": "C’est plus simple et plus juste qu’un impôt calculé sur de vieilles bases.",
+   "cons": "Certains paieraient plus, et les locataires pourraient payer à nouveau."
+  },
+  "mesure-antoine-mikolajczak-energie": {
+   "meaning": "L’essence et le gaz coûteraient plus cher. En échange, une grande partie de la taxe serait reversée chaque mois aux ménages.",
+   "pros": "Ceux qui polluent peu y gagnent, et tout le monde est poussé à changer.",
+   "cons": "Ceux qui n’ont pas d’autre choix que la voiture peuvent y perdre."
+  },
+  "mesure-antoine-mikolajczak-ecole": {
+   "meaning": "De temps en temps, les élèves découvriraient leur région : son histoire, ses métiers, sa nature.",
+   "pros": "On apprend mieux à partir de ce qui est près de chez soi.",
+   "cons": "Les programmes sont déjà chargés."
+  },
+  "mesure-antoine-mikolajczak-travail": {
+   "meaning": "Pour toucher de l’argent public, une entreprise devrait respecter des règles, par exemple ne pas avoir fraudé.",
+   "pros": "L’argent public récompense ceux qui jouent le jeu.",
+   "cons": "Plus de conditions, c’est plus de dossiers, surtout pour les petites entreprises."
+  },
+  "mesure-antoine-mikolajczak-societe": {
+   "meaning": "Les produits mauvais pour la santé, comme les sodas ou les plats très transformés, coûteraient plus cher.",
+   "pros": "On mange mieux, et l’argent peut servir aux soins.",
+   "cons": "Cela pèse surtout sur les petits budgets."
+  },
+  "mesure-selma-labib-travail": {
+   "meaning": "Une entreprise ne pourrait plus licencier. Le travail serait partagé, avec le même salaire pour moins d’heures.",
+   "pros": "Chacun garde un emploi, même dans les moments difficiles.",
+   "cons": "Une entreprise en difficulté peut couler, et hésiter à embaucher."
+  },
+  "mesure-selma-labib-budget": {
+   "meaning": "L’État prendrait les plus grandes entreprises sans payer leurs propriétaires.",
+   "pros": "Les grandes richesses doivent servir à tous.",
+   "cons": "C’est contraire au droit de propriété, et les investisseurs partiraient."
+  },
+  "mesure-selma-labib-immigration": {
+   "meaning": "Chacun pourrait venir vivre en France sans demander d’autorisation.",
+   "pros": "Tout le monde a le droit de chercher une vie meilleure.",
+   "cons": "L’école, le logement et l’hôpital peuvent avoir du mal à suivre."
+  },
+  "carte-gabriel-attal-b23767c0": {
+   "meaning": "Il y aurait moins de règles à respecter et de papiers à remplir, surtout pour les entreprises.",
+   "pros": "On perd moins de temps et d’argent, et on peut créer plus facilement.",
+   "cons": "Beaucoup de règles protègent la santé, les salariés ou la nature."
+  },
+  "carte-gabriel-attal-efb3d2c9": {
+   "meaning": "Les magasins et les entreprises pourraient ouvrir ces jours-là, avec les salariés qui l’acceptent.",
+   "pros": "Certains veulent gagner plus, et des clients le demandent.",
+   "cons": "Le volontariat est parfois forcé, et un jour de repos commun compte pour les familles."
+  },
+  "carte-gabriel-attal-c7bfc26c": {
+   "meaning": "Un nouveau produit d’épargne, comme le Livret A. L’argent déposé servirait à construire des crèches.",
+   "pros": "Les Français épargnent beaucoup : autant que cela serve aux familles.",
+   "cons": "Construire ne suffit pas : il manque surtout du personnel."
+  },
+  "carte-gabriel-attal-970ab009": {
+   "meaning": "Dès le collège, chaque élève aurait des heures pour découvrir les métiers et choisir sa voie.",
+   "pros": "On choisit mieux quand on connaît les métiers.",
+   "cons": "À cet âge, on change souvent d’avis, et l’emploi du temps est plein."
+  },
+  "carte-gabriel-attal-e65dd4a8": {
+   "meaning": "Ce juge décide des aménagements : sortie anticipée, bracelet, semi-liberté. Il n’existerait plus.",
+   "pros": "La peine prononcée est celle qui est faite.",
+   "cons": "Préparer la sortie évite souvent la récidive, et désengorge les prisons."
+  },
+  "carte-gabriel-attal-23e2be92": {
+   "meaning": "Ces foires où l’on vend de très jeunes animaux seraient interdites.",
+   "pros": "On évite les achats sur un coup de tête, suivis d’abandons.",
+   "cons": "Des éleveurs sérieux perdent un moyen de rencontrer les familles."
+  },
+  "carte-gabriel-attal-6ee0ff49": {
+   "meaning": "Certains produits arrivent de Chine à un prix plus bas que leur coût. Une taxe à l’entrée compenserait.",
+   "pros": "Les usines françaises et européennes se battent à armes égales.",
+   "cons": "Les prix montent en magasin, et la Chine peut répondre en taxant nos produits."
+  },
+  "carte-gabriel-attal-23b08b8c": {
+   "meaning": "Avant de vendre un médicament, on le teste sur des volontaires. Les autorisations arriveraient deux fois plus vite.",
+   "pros": "Les malades ont accès plus tôt aux nouveaux traitements.",
+   "cons": "Aller vite ne doit pas réduire les vérifications de sécurité."
+  },
+  "carte-gabriel-attal-de852715": {
+   "meaning": "Il y a aujourd’hui 577 députés et 348 sénateurs. Il y en aurait beaucoup moins.",
+   "pros": "C’est moins cher, et chaque élu pèse plus.",
+   "cons": "Chacun représente plus d’habitants et connaît moins bien son territoire."
+  },
+  "carte-gabriel-attal-a548988f": {
+   "meaning": "On utiliserait surtout de l’électricité pour rouler, se chauffer et produire.",
+   "pros": "On pollue moins et on dépend moins des pays qui vendent du pétrole.",
+   "cons": "C’est très rapide : il faut changer des millions de voitures et de chaudières."
+  },
+  "carte-gabriel-attal-1eb87e54": {
+   "meaning": "Si un locataire ne paie plus, l’État paierait ou poursuivrait à la place du propriétaire.",
+   "pros": "Les propriétaires louent plus facilement, même à des profils fragiles.",
+   "cons": "L’argent public couvre un risque privé."
+  },
+  "carte-gabriel-attal-cbf04a5e": {
+   "meaning": "Les syndicats et les patrons géreraient seuls les retraites, comme ils le font déjà pour la complémentaire.",
+   "pros": "Ceux qui paient les cotisations décident, loin des élections.",
+   "cons": "S’ils ne sont pas d’accord, c’est l’État qui devra payer."
+  },
+  "carte-gabriel-attal-16518349": {
+   "meaning": "Dès qu’un titre de séjour expire, les aides s’arrêteraient.",
+   "pros": "Les aides sont réservées à ceux qui sont en règle.",
+   "cons": "Les préfectures ont du retard : des personnes en règle seraient coupées par erreur."
+  },
+  "carte-gabriel-attal-8761f284": {
+   "meaning": "Il n’y aurait plus de nombre maximum d’heures supplémentaires par an.",
+   "pros": "Ceux qui veulent gagner plus peuvent le faire.",
+   "cons": "Trop d’heures abîment la santé, et un salarié ose rarement refuser."
+  },
+  "carte-gabriel-attal-a7f1c763": {
+   "meaning": "Les formations dont les diplômés trouvent peu de travail fermeraient ou changeraient.",
+   "pros": "Les étudiants évitent des études sans débouchés.",
+   "cons": "L’université sert aussi à penser et à chercher, pas seulement à trouver un emploi."
+  },
+  "carte-gabriel-attal-312fd531": {
+   "meaning": "Si un mineur commet des dégâts, son père et sa mère devraient en répondre, même séparés.",
+   "pros": "Les parents sont poussés à s’impliquer tous les deux.",
+   "cons": "Un parent seul ou dépassé peut être puni sans pouvoir y faire grand-chose."
+  },
+  "carte-gabriel-attal-1318cc20": {
+   "meaning": "Un produit venu de l’étranger devrait suivre les mêmes règles qu’un produit fait ici.",
+   "pros": "Nos producteurs ne seraient plus concurrencés par des produits interdits chez nous.",
+   "cons": "Les prix pourraient monter, et d’autres pays pourraient bloquer nos produits."
+  },
+  "carte-gabriel-attal-0efefdfb": {
+   "meaning": "Les chercheurs auraient plus vite accès aux données médicales, sans les noms des patients.",
+   "pros": "On trouve plus vite de nouveaux traitements.",
+   "cons": "Ces données sont très intimes : une fuite aurait de lourdes conséquences."
+  },
+  "carte-gabriel-attal-a018c4e3": {
+   "meaning": "La France a l’arme nucléaire. Elle promettrait de protéger aussi ses voisins européens.",
+   "pros": "L’Europe se défend sans dépendre des États-Unis.",
+   "cons": "La France pourrait être entraînée dans une guerre qui n’est pas la sienne."
+  },
+  "carte-gabriel-attal-501899fc": {
+   "meaning": "L’intéressement est une prime liée aux résultats de l’entreprise. La moitié serait mise de côté pour la retraite.",
+   "pros": "Les salariés se préparent un complément de pension.",
+   "cons": "Beaucoup ont besoin de cette prime tout de suite."
+  },
+  "carte-gabriel-attal-9e48910e": {
+   "meaning": "Une carte donnerait des réductions et des droits aux parents qui élèvent seuls leurs enfants.",
+   "pros": "Un seul salaire pour tout payer, c’est dur : la carte aide au quotidien.",
+   "cons": "Prouver qu’on est seul peut être compliqué ou gênant."
+  },
+  "carte-gabriel-attal-aae9ef70": {
+   "meaning": "Les fumeurs et anciens fumeurs seraient invités à passer un examen pour repérer la maladie très tôt.",
+   "pros": "Pris tôt, ce cancer se soigne beaucoup mieux.",
+   "cons": "Un examen peut inquiéter à tort, et il faut assez de radiologues."
+  },
+  "carte-gabriel-attal-c64870b0": {
+   "meaning": "Des réservistes, des citoyens formés à temps partiel, aideraient policiers et gendarmes dans la rue.",
+   "pros": "Il y a plus de présence pour un coût limité.",
+   "cons": "Ils sont moins formés que des professionnels."
+  },
+  "carte-gabriel-attal-9c6587d3": {
+   "meaning": "L’État s’engagerait sur un résultat précis pour que moins de gens se blessent ou meurent au travail.",
+   "pros": "Un chiffre à tenir oblige à agir et permet de vérifier.",
+   "cons": "Un objectif ne suffit pas sans contrôles ni moyens en plus."
+  },
+  "carte-gabriel-attal-2f5f874b": {
+   "meaning": "Les armées choisiraient d’abord du matériel européen plutôt qu’américain, par exemple.",
+   "pros": "L’Europe dépend moins des autres et crée des emplois.",
+   "cons": "Le matériel européen peut être plus cher ou plus long à obtenir."
+  },
+  "carte-gabriel-attal-9ea40b22": {
+   "meaning": "L’État jouerait le rôle de caution pour les locataires.",
+   "pros": "Il serait plus facile de louer sans parents aisés pour se porter garants.",
+   "cons": "Certains pourraient moins faire attention à payer, aux frais de tous."
+  },
+  "carte-olivier-becht-3652610e": {
+   "meaning": "On formerait beaucoup plus d’ingénieurs et de techniciens, dont l’industrie manque.",
+   "pros": "Sans eux, pas d’usines, de centrales ni de trains.",
+   "cons": "Il faut des élèves intéressés et bons en sciences dès le lycée."
+  },
+  "carte-olivier-becht-6f919057": {
+   "meaning": "Les salariés posséderaient une petite part de l’entreprise où ils travaillent, et gagneraient avec elle.",
+   "pros": "Ils profitent de la réussite de l’entreprise et s’y sentent plus impliqués.",
+   "cons": "Si l’entreprise va mal, ils peuvent perdre leur emploi et leur épargne."
+  },
+  "carte-olivier-becht-5f98a470": {
+   "meaning": "On installerait des rampes, des ascenseurs ou des repères pour que chacun puisse entrer et circuler.",
+   "pros": "Chacun doit pouvoir aller partout, comme tout le monde.",
+   "cons": "Les travaux coûtent cher, surtout pour les petites communes et les commerces."
+  },
+  "carte-olivier-becht-a619d2ab": {
+   "meaning": "Une personne condamnée pour cruauté n’aurait plus le droit de posséder un animal.",
+   "pros": "On évite que cela recommence.",
+   "cons": "C’est difficile à vérifier, et une interdiction à vie peut sembler lourde."
+  },
+  "carte-olivier-becht-2b03e888": {
+   "meaning": "La France fabriquerait en masse ces petits appareils sans pilote, très utilisés dans les guerres récentes.",
+   "pros": "Ils coûtent moins cher qu’un avion et n’exposent pas de pilote.",
+   "cons": "Ils sont vite dépassés, et cet argent pourrait servir à autre chose."
+  },
+  "carte-olivier-becht-3b220982": {
+   "meaning": "Avant une grande loi, chacun pourrait donner son avis sur un site.",
+   "pros": "Les citoyens participent, et la loi peut être améliorée.",
+   "cons": "Ceux qui répondent ne représentent pas tout le monde."
+  },
+  "carte-olivier-becht-46e2afb4": {
+   "meaning": "Une friche est un terrain abandonné, comme une vieille usine. On y ferait plus facilement des logements.",
+   "pros": "On construit sans prendre de terres agricoles.",
+   "cons": "Dépolluer et transformer coûte souvent plus cher que du neuf."
+  },
+  "carte-olivier-becht-1b18c9a5": {
+   "meaning": "Ces carburants sont fabriqués avec de l’électricité et du CO2, sans pétrole, surtout pour les avions.",
+   "pros": "On pollue moins sans changer tous les moteurs.",
+   "cons": "Leur fabrication demande énormément d’électricité et coûte cher."
+  },
+  "carte-olivier-becht-38c2b224": {
+   "meaning": "Une seule carte prouverait qui tu es et ouvrirait tes remboursements de soins.",
+   "pros": "Il est plus difficile d’utiliser la carte d’un autre.",
+   "cons": "Tout mettre au même endroit inquiète pour la vie privée."
+  },
+  "carte-olivier-becht-d1afdb43": {
+   "meaning": "Une mosquée, une église ou un temple ne pourrait plus recevoir d’argent d’un autre pays.",
+   "pros": "On évite qu’un État étranger influence les fidèles.",
+   "cons": "Certains lieux de culte n’auraient plus de quoi se financer."
+  },
+  "carte-olivier-becht-1a60a3d0": {
+   "meaning": "Les villes embaucheraient plus de policiers municipaux, parfois partagés entre plusieurs communes.",
+   "pros": "Ils connaissent le terrain et rassurent les habitants.",
+   "cons": "Les villes pauvres ne peuvent pas suivre, et la sécurité est le rôle de l’État."
+  },
+  "carte-olivier-becht-ed42fe56": {
+   "meaning": "Cette chasse attrape de petits oiseaux avec des tiges enduites de colle.",
+   "pros": "Les oiseaux souffrent, et des espèces protégées sont prises aussi.",
+   "cons": "C’est une tradition ancienne dans certains villages."
+  },
+  "carte-olivier-becht-c79305fc": {
+   "meaning": "Quand le navire sera remplacé, on pourrait le visiter, au lieu de le démonter.",
+   "pros": "C’est un morceau d’histoire à montrer à tous.",
+   "cons": "L’entretien et le retrait des parties nucléaires coûtent très cher."
+  },
+  "carte-olivier-becht-b5b2a52b": {
+   "meaning": "Plusieurs départements volontaires pourraient s’unir pour former une plus grande collectivité.",
+   "pros": "Ils partagent leurs moyens et retrouvent une identité forte.",
+   "cons": "Le pouvoir s’éloigne des habitants, et l’organisation change encore."
+  },
+  "carte-olivier-becht-e228303b": {
+   "meaning": "Les soignants et les pompiers passeraient en premier pour un logement proche de l’hôpital ou de la caserne.",
+   "pros": "Ils travaillent la nuit et ne peuvent plus se loger en ville.",
+   "cons": "D’autres métiers utiles attendent aussi un logement."
+  },
+  "carte-olivier-becht-ae1c6341": {
+   "meaning": "Un étranger qui ne respecte pas les lois ou les principes du pays devrait le quitter.",
+   "pros": "Vivre ici suppose d’accepter les règles communes.",
+   "cons": "Refuser des « valeurs » est flou : qui en décide, et comment ?"
+  },
+  "carte-olivier-becht-737c049e": {
+   "meaning": "Chaque euro cotisé te donnerait des points. À la retraite, tes points deviendraient une pension.",
+   "pros": "La règle est la même pour tous, et plus facile à comprendre.",
+   "cons": "La valeur du point peut baisser, donc on ne sait pas combien on touchera."
+  },
+  "carte-olivier-becht-0bfd811b": {
+   "meaning": "Un procès ne pourrait pas durer plus de 18 mois à chaque étape.",
+   "pros": "Attendre des années fait souffrir les victimes comme les accusés.",
+   "cons": "Sans plus de juges, aller plus vite peut nuire à la qualité."
+  },
+  "carte-olivier-becht-59ee66c9": {
+   "meaning": "L’État chercherait davantage ceux qui trichent sur leurs impôts, leurs cotisations ou leurs aides.",
+   "pros": "C’est de l’argent dû, sans impôt nouveau.",
+   "cons": "Le montant est difficile à atteindre, et des erreurs peuvent être prises pour des fraudes."
+  },
+  "carte-olivier-becht-1e14d879": {
+   "meaning": "La France préparerait ses sportifs pour gagner 45 médailles aux Jeux d’été de 2028.",
+   "pros": "Les champions font rêver et donnent envie de faire du sport.",
+   "cons": "L’argent pourrait aller aux clubs de quartier."
+  },
+  "carte-olivier-becht-2577b9d6": {
+   "meaning": "On travaillerait plus longtemps dans sa vie, mais on pourrait s’arrêter un an en étant payé.",
+   "pros": "On souffle, on se forme ou on s’occupe d’un proche.",
+   "cons": "Il faut financer cette année, et tous n’oseront pas s’absenter."
+  },
+  "carte-olivier-becht-77190258": {
+   "meaning": "Les agriculteurs seraient payés pour prendre soin des haies, des sols et des bois.",
+   "pros": "Ces services sont utiles à tous : ils méritent un salaire.",
+   "cons": "C’est de l’argent public, et il faut vérifier que c’est bien fait."
+  },
+  "carte-olivier-becht-c116a589": {
+   "meaning": "La France fabriquerait de nouveau ses balles pour fusils et pistolets, qu’elle achète à l’étranger.",
+   "pros": "En cas de crise, l’armée et la police ne manquent de rien.",
+   "cons": "Les produire ici coûte plus cher que les acheter."
+  },
+  "carte-olivier-becht-b2a908ce": {
+   "meaning": "On aiderait d’abord les personnes âgées à rester chez elles, plutôt qu’à aller en maison de retraite.",
+   "pros": "La plupart préfèrent vieillir chez elles.",
+   "cons": "Il manque des aides à domicile, et certaines situations sont trop lourdes."
+  },
+  "carte-juan-branco-f5851f67": {
+   "meaning": "Une ferme ne pourrait pas recevoir plus de 70 000 € d’aides par personne qui y travaille.",
+   "pros": "L’argent est mieux partagé et profite aux petites fermes.",
+   "cons": "De grandes exploitations perdent un revenu dont elles dépendent."
+  },
+  "carte-juan-branco-7385d7c3": {
+   "meaning": "Aujourd’hui, une partie de la pension n’est pas comptée pour l’impôt. Elle le serait entièrement.",
+   "pros": "Elle ressemble à celle des salariés pour leurs frais de travail, que les retraités n’ont plus.",
+   "cons": "Des retraités paieraient plus, ou deviendraient imposables."
+  },
+  "carte-juan-branco-e8910643": {
+   "meaning": "La police peut garder un suspect pour l’interroger. Elle ne pourrait plus le faire au-delà d’un jour.",
+   "pros": "Être privé de liberté sans être jugé doit rester bref.",
+   "cons": "Certaines enquêtes compliquées demandent plus de temps."
+  },
+  "carte-juan-branco-a5a99662": {
+   "meaning": "On ne pourrait plus publier qui est en tête des mois avant l’élection.",
+   "pros": "On parlerait plus des idées et moins de la course.",
+   "cons": "Les gens seraient moins informés, et des chiffres douteux circuleraient quand même."
+  },
+  "carte-juan-branco-cc601a7d": {
+   "meaning": "L’État aiderait les panneaux solaires sur les toits et les parkings, mais plus dans les champs ou la nature.",
+   "pros": "On produit de l’énergie sans prendre de terres.",
+   "cons": "C’est souvent plus cher et plus lent que de grands champs de panneaux."
+  },
+  "carte-juan-branco-7f304d25": {
+   "meaning": "Des médecins et infirmiers iraient d’école en école pour examiner les élèves.",
+   "pros": "Beaucoup d’enfants ne voient jamais de médecin scolaire.",
+   "cons": "Il faut trouver ces soignants, qui manquent déjà."
+  },
+  "carte-juan-branco-1e6caaaf": {
+   "meaning": "Une chaîne commune aux pays autour de la Méditerranée parlerait de leur culture et de leur actualité.",
+   "pros": "On se connaît mieux d’une rive à l’autre.",
+   "cons": "C’est une dépense, et l’on ne sait pas qui la regarderait."
+  },
+  "carte-juan-branco-6ffef407": {
+   "meaning": "Serviettes et tampons seraient distribués gratuitement, par exemple à l’école ou en pharmacie.",
+   "pros": "Des jeunes et des femmes s’en privent faute d’argent.",
+   "cons": "La dépense revient à tous, même pour celles qui peuvent payer."
+  },
+  "carte-juan-branco-f0338262": {
+   "meaning": "Chaque salarié devrait faire partie d’un syndicat, celui de son choix.",
+   "pros": "Les syndicats sont plus forts pour négocier.",
+   "cons": "Être libre de se syndiquer, c’est aussi être libre de refuser."
+  },
+  "carte-juan-branco-afc250d9": {
+   "meaning": "Des pays du sud de l’Europe et du nord de l’Afrique décideraient ensemble de certains sujets.",
+   "pros": "On partage une mer, une histoire et des défis communs.",
+   "cons": "Ces pays sont très différents, et certains sont en conflit."
+  },
+  "carte-juan-branco-4e3a916b": {
+   "meaning": "On ne verrait plus de publicité pour les sodas, les chips ou les plats industriels.",
+   "pros": "Les enfants sont moins poussés à mal manger.",
+   "cons": "Les médias perdent des recettes, et chacun est libre de choisir."
+  },
+  "carte-juan-branco-3f372ec1": {
+   "meaning": "Il faudrait réussir l’examen de troisième pour passer en seconde.",
+   "pros": "Les élèves travaillent plus et arrivent avec le niveau.",
+   "cons": "Ceux qui échouent redoublent ou risquent d’abandonner."
+  },
+  "carte-juan-branco-daeee398": {
+   "meaning": "Divorce, voisinage, petit litige : aller devant le juge ne coûterait rien pour les cas courants.",
+   "pros": "On ne renonce plus à ses droits faute d’argent.",
+   "cons": "Les tribunaux, déjà débordés, auraient encore plus d’affaires."
+  },
+  "carte-juan-branco-33bf7cb2": {
+   "meaning": "Plus d’emballages jetables en plastique. On rapporterait les bouteilles ou les bocaux contre quelques centimes.",
+   "pros": "Il y a moins de déchets dans la nature et dans la mer.",
+   "cons": "Les magasins doivent tout réorganiser, et le plastique garde bien les aliments."
+  },
+  "carte-juan-branco-4b65fd22": {
+   "meaning": "L’État fabriquerait lui-même certains médicaments, à côté des laboratoires privés.",
+   "pros": "Cela évite les pénuries et les prix trop élevés.",
+   "cons": "Cela coûte cher, et ce n’est pas le métier de l’État."
+  },
+  "carte-juan-branco-b32241d7": {
+   "meaning": "Netflix, Spotify ou Disney devraient produire ou montrer plus d’œuvres françaises.",
+   "pros": "Nos films, séries et chansons gardent leur place.",
+   "cons": "Le public choisit ce qu’il aime, et les abonnements peuvent augmenter."
+  },
+  "carte-juan-branco-0fd90c6e": {
+   "meaning": "La France aiderait directement un pays, à certaines conditions, sans passer par des organismes internationaux.",
+   "pros": "On sait où va l’argent et on peut demander quelque chose en échange.",
+   "cons": "Des pays très pauvres peuvent être abandonnés pour des raisons politiques."
+  },
+  "carte-juan-branco-c0745f67": {
+   "meaning": "En moyenne, chaque personne qui travaille ferait plus d’heures par an qu’aujourd’hui.",
+   "pros": "Travailler plus produit plus de richesse et finance les retraites.",
+   "cons": "Cela veut dire moins de repos, et tout le monde n’a pas le travail voulu."
+  },
+  "carte-juan-branco-f8cb4a08": {
+   "meaning": "La France faciliterait la venue de chercheurs, d’ingénieurs ou de médecins étrangers.",
+   "pros": "Ils aident les entreprises et les hôpitaux à avancer.",
+   "cons": "Leur pays d’origine perd ceux qu’il a formés."
+  },
+  "carte-juan-branco-19ba3437": {
+   "meaning": "Chacun pourrait voir en ligne où va l’argent public, dépense par dépense.",
+   "pros": "La transparence évite le gaspillage et les abus.",
+   "cons": "C’est beaucoup de travail, et des dépenses doivent rester secrètes."
+  },
+  "carte-juan-branco-5316fe5a": {
+   "meaning": "Les électeurs pourraient renvoyer un élu avant la fin, ou l’obliger à suivre ce qu’il a promis.",
+   "pros": "Un élu qui trahit ses promesses ne reste pas en place.",
+   "cons": "Il ne peut plus changer d’avis ni prendre de décision impopulaire mais utile."
+  },
+  "carte-juan-branco-0c1b2b1a": {
+   "meaning": "Tous les élèves auraient les mêmes livres scolaires, écrits par l’État.",
+   "pros": "C’est moins cher, et tous apprennent la même chose.",
+   "cons": "Le gouvernement pourrait imposer sa vision, et les professeurs choisissent moins."
+  },
+  "carte-juan-branco-5a51b6e8": {
+   "meaning": "Seul l’État pourrait vendre ces produits, y compris des drogues aujourd’hui interdites.",
+   "pros": "Les trafiquants perdent leur marché, et l’État contrôle la qualité.",
+   "cons": "Vendre de la drogue légalement peut encourager à en prendre."
+  },
+  "carte-juan-branco-2433a236": {
+   "meaning": "Le chalutage traîne un grand filet au fond de la mer. Il serait interdit très en dessous de la surface.",
+   "pros": "Il détruit des fonds marins qui mettent des siècles à se refaire.",
+   "cons": "Des pêcheurs perdent leur activité, et le poisson vient d’ailleurs."
+  },
+  "carte-juan-branco-f708050b": {
+   "meaning": "Le carburant des avions est peu taxé. Celui des vols à l’intérieur de la France le serait.",
+   "pros": "Le train devient plus intéressant, et l’avion paie sa pollution.",
+   "cons": "Les billets montent, surtout pour la Corse et les villes mal reliées."
+  },
+  "carte-juan-branco-d04afb73": {
+   "meaning": "Les journaux ne recevraient plus d’argent de l’État.",
+   "pros": "Un journal doit vivre de ses lecteurs, pas des impôts.",
+   "cons": "Des journaux peuvent fermer, et l’information être moins variée."
+  },
+  "carte-juan-branco-eeba6671": {
+   "meaning": "Il y aurait deux fois plus d’agents pour contrôler les marchandises et arrêter les trafics.",
+   "pros": "On saisit plus de drogue, d’armes et de contrefaçons.",
+   "cons": "C’est cher, et recruter autant prend des années."
+  },
+  "carte-juan-branco-78f93ad7": {
+   "meaning": "Au lieu de demander plusieurs aides différentes, on n’en toucherait qu’une.",
+   "pros": "C’est plus simple, et moins de personnes passent à côté de leurs droits.",
+   "cons": "Certaines familles pourraient toucher moins qu’avec les aides actuelles."
+  },
+  "carte-clara-egger-3b109e1d": {
+   "meaning": "Chaque pays choisirait les sujets sur lesquels il veut travailler avec les autres Européens.",
+   "pros": "On coopère par envie, pas par obligation.",
+   "cons": "Si chacun prend ce qui l’arrange, l’Union perd sa force."
+  },
+  "carte-clara-egger-6112c0ed": {
+   "meaning": "On ne pourrait plus changer la Constitution au Parlement seul : il faudrait un vote des Français.",
+   "pros": "Les règles du jeu appartiennent au peuple.",
+   "cons": "Des changements utiles et simples deviennent longs et incertains."
+  },
+  "carte-clara-egger-0b2c7ad3": {
+   "meaning": "Les habitants des territoires d’outre-mer seraient consultés sur leur avenir.",
+   "pros": "Ce sont eux qui y vivent : leur avis passe en premier.",
+   "cons": "En Nouvelle-Calédonie, trois votes ont déjà eu lieu et divisé la population."
+  },
+  "carte-clara-egger-675c3d50": {
+   "meaning": "Les députés et les sénateurs auraient plus de poids face au président et au gouvernement.",
+   "pros": "Les lois sont mieux discutées par ceux que l’on a élus.",
+   "cons": "Sans majorité, le pays peut se retrouver bloqué."
+  },
+  "carte-clara-egger-92804c03": {
+   "meaning": "Chaque mois, le gouvernement dirait ce qu’il a fait et ce qui a avancé ou non.",
+   "pros": "Les citoyens peuvent suivre et juger sur des faits.",
+   "cons": "Cela peut devenir de la communication, et un mois est court."
+  },
+  "carte-clara-egger-91f88d81": {
+   "meaning": "Quand le pouvoir nomme un préfet, un général ou un directeur, il devrait expliquer pourquoi.",
+   "pros": "On évite les postes donnés aux amis.",
+   "cons": "Tout justifier en public peut gêner, surtout pour l’armée."
+  },
+  "carte-marine-le-pen-20ba0b92": {
+   "meaning": "Les jeunes qui travaillent ne paieraient pas d’impôt sur le revenu avant 30 ans, sauf les plus hauts salaires.",
+   "pros": "Ils débutent, se logent mal et ont besoin d’un coup de pouce.",
+   "cons": "Beaucoup n’en paient déjà pas : l’avantage va aux mieux payés."
+  },
+  "carte-marine-le-pen-4838b906": {
+   "meaning": "Quand on revend un logement plus cher qu’à l’achat, hors résidence principale, le gain est taxé. La taxe disparaîtrait deux fois plus tôt.",
+   "pros": "Des propriétaires vendent plus vite, et le marché bouge.",
+   "cons": "L’État perd de l’argent, au profit de ceux qui possèdent déjà."
+  },
+  "carte-marine-le-pen-d4719759": {
+   "meaning": "Cette loi de 2017 arrête peu à peu la recherche de pétrole et de gaz en France. Elle serait annulée.",
+   "pros": "Autant produire ici ce qu’on achète ailleurs.",
+   "cons": "Le climat demande de laisser ces énergies dans le sol."
+  },
+  "carte-marine-le-pen-70b4cce1": {
+   "meaning": "Celui qui casse un abribus ou une vitrine devrait rembourser la totalité.",
+   "pros": "C’est à celui qui casse de payer, pas aux contribuables.",
+   "cons": "Beaucoup n’ont pas les moyens, et la dette peut les enfoncer."
+  },
+  "carte-marine-le-pen-eb0f86eb": {
+   "meaning": "L’école se concentrerait sur la lecture, et récompenserait plus l’effort et les résultats.",
+   "pros": "Lire bien est la clé de tout, et l’effort doit être reconnu.",
+   "cons": "Le mérite dépend aussi de l’aide reçue à la maison."
+  },
+  "carte-marine-le-pen-4ddc869a": {
+   "meaning": "Aucun nouveau pays, comme l’Ukraine ou la Serbie, ne pourrait entrer dans l’Union.",
+   "pros": "À plus de vingt-sept, décider devient impossible et coûte plus cher.",
+   "cons": "Laisser ces pays dehors peut les pousser vers la Russie ou la Chine."
+  },
+  "carte-marine-le-pen-e8c112f4": {
+   "meaning": "Les jeunes commenceraient à travailler plus jeunes, par exemple avec des études plus courtes ou l’apprentissage.",
+   "pros": "Ils gagnent leur vie et cotisent plus tôt.",
+   "cons": "Des études plus longues protègent mieux du chômage."
+  },
+  "carte-marine-le-pen-b9ac261d": {
+   "meaning": "Dents, lunettes, appareils auditifs : l’État aiderait davantage à payer ces soins.",
+   "pros": "Bien voir, entendre et manger ne doit pas dépendre du revenu.",
+   "cons": "Une partie est déjà remboursée à 100 %, et la dépense est lourde."
+  },
+  "carte-marine-le-pen-77d01dc4": {
+   "meaning": "Une « part » réduit l’impôt. Une personne veuve paierait donc moins d’impôt sur le revenu.",
+   "pros": "Seul, on garde les mêmes charges avec un revenu en moins.",
+   "cons": "Cela n’aide pas ceux qui ne paient pas d’impôt, souvent les plus modestes."
+  },
+  "carte-marine-le-pen-66a5bda0": {
+   "meaning": "L’État paierait le permis des jeunes qui n’ont jamais été condamnés.",
+   "pros": "Sans permis, pas de travail dans beaucoup d’endroits.",
+   "cons": "Il coûte cher, et des jeunes ayant fait une erreur en ont aussi besoin."
+  },
+  "carte-marine-le-pen-11e020d4": {
+   "meaning": "Les retraites coûtent plus que ce que rapportent les cotisations. Cet écart serait divisé par deux.",
+   "pros": "Le système tient pour les jeunes d’aujourd’hui.",
+   "cons": "Il faut cotiser plus, partir plus tard ou toucher moins."
+  },
+  "carte-marine-le-pen-2e7ec8da": {
+   "meaning": "Une entreprise paierait 1 000 € par an pour chaque salarié venu d’un pays hors de l’Union.",
+   "pros": "Elle est poussée à embaucher d’abord ceux qui sont déjà là.",
+   "cons": "Des secteurs ne trouvent personne, et l’on pénalise ces salariés."
+  },
+  "carte-marine-le-pen-407fe3cc": {
+   "meaning": "Les cigarettes et l’alcool seraient taxés de la même façon dans toute l’Europe.",
+   "pros": "Plus besoin de passer la frontière pour payer moins cher.",
+   "cons": "Chaque pays veut garder le choix de ses taxes."
+  },
+  "carte-marine-le-pen-50a82462": {
+   "meaning": "Quand l’entreprise gagne de l’argent, davantage de salariés recevraient une prime.",
+   "pros": "Ceux qui créent la richesse en touchent une partie.",
+   "cons": "Certaines entreprises pourraient donner des primes au lieu d’augmenter les salaires."
+  },
+  "carte-marine-le-pen-5ff5b807": {
+   "meaning": "Ce pesticide a pollué les sols de Guadeloupe et de Martinique. Les personnes touchées seraient indemnisées plus vite.",
+   "pros": "L’État l’a autorisé : il doit réparer.",
+   "cons": "Prouver le lien avec une maladie est difficile, et le coût peut être élevé."
+  },
+  "carte-marine-le-pen-86484fd3": {
+   "meaning": "Les enfants réduisent l’impôt des parents. Aujourd’hui, l’avantage double au troisième enfant. Ce serait dès le deuxième.",
+   "pros": "Les familles de deux enfants gardent plus d’argent.",
+   "cons": "Ceux qui ne paient pas d’impôt n’y gagnent rien."
+  },
+  "carte-marine-le-pen-f83098b1": {
+   "meaning": "Une personne qui pourrait partir à la retraite mais continue ne paierait plus de cotisations : elle gagnerait plus.",
+   "pros": "On garde des gens expérimentés, qui le souhaitent.",
+   "cons": "La Sécurité sociale perd des recettes."
+  },
+  "carte-marine-le-pen-b7292e5a": {
+   "meaning": "Le proxénétisme, c’est gagner de l’argent avec la prostitution d’une autre personne. Avant 15 ans, ce serait toujours jugé comme un crime.",
+   "pros": "Exploiter un enfant doit être puni au plus haut niveau.",
+   "cons": "Un procès criminel est plus long : les victimes attendent davantage."
+  },
+  "carte-marine-le-pen-d2cbab71": {
+   "meaning": "Construire un logement demanderait moins de règles et moins d’attente.",
+   "pros": "On construit plus vite et moins cher.",
+   "cons": "Des règles protègent la sécurité, le confort et l’environnement."
+  },
+  "carte-marine-le-pen-a71580ef": {
+   "meaning": "Le Parlement fixerait dix ans d’investissements pour les territoires d’outre-mer.",
+   "pros": "Eau, routes, écoles : il faut du temps et de la visibilité.",
+   "cons": "Une promesse sur dix ans peut être défaite par le gouvernement suivant."
+  },
+  "carte-marine-le-pen-e25e53fc": {
+   "meaning": "Une personne condamnée commencerait sa peine tout de suite.",
+   "pros": "Une peine qui arrive des mois plus tard perd son sens.",
+   "cons": "Les prisons sont pleines, et un appel peut changer la décision."
+  },
+  "carte-marine-le-pen-cb208071": {
+   "meaning": "Un produit fabriqué loin ou avec beaucoup de pollution coûterait plus cher en arrivant en France.",
+   "pros": "Cela protège la planète et les usines d’ici.",
+   "cons": "Le consommateur paierait plus cher."
+  },
+  "carte-marine-le-pen-00dc9346": {
+   "meaning": "Le fonds vert aide les villes à financer l’écologie. L’argent irait surtout à se protéger des inondations et des feux.",
+   "pros": "Les catastrophes se multiplient : protégeons les habitants.",
+   "cons": "Réduire la pollution reste le moyen d’éviter qu’elles empirent."
+  },
+  "carte-marine-le-pen-719ad2ba": {
+   "meaning": "L’État mettrait de l’argent dans des entreprises françaises pour les aider à grandir et à rester françaises.",
+   "pros": "On évite que nos pépites soient vendues à l’étranger.",
+   "cons": "L’État peut mal choisir et perdre l’argent de tous."
+  },
+  "carte-david-lisnard-359b4c49": {
+   "meaning": "Un salarié doit prendre au moins 12 jours de congés d’affilée entre mai et octobre. Il pourrait les prendre quand il veut.",
+   "pros": "Chacun organise ses vacances comme il l’entend.",
+   "cons": "Un patron pourrait refuser de longues vacances d’été."
+  },
+  "carte-david-lisnard-e72d0b9b": {
+   "meaning": "Près d’un monument, ces architectes peuvent refuser des travaux. Ils pourraient le faire moins souvent.",
+   "pros": "Rénover ou construire devient plus simple.",
+   "cons": "Les centres anciens peuvent perdre leur beauté."
+  },
+  "carte-david-lisnard-0a4eb091": {
+   "meaning": "Une personne entrée sans autorisation ne pourrait jamais obtenir de papiers.",
+   "pros": "La règle est claire : on ne récompense pas la fraude.",
+   "cons": "Des gens présents et en emploi depuis des années restent sans droits."
+  },
+  "carte-david-lisnard-f126f8fa": {
+   "meaning": "Un logement vide est taxé dans certaines villes. Il ne le serait plus pendant les travaux.",
+   "pros": "On ne punit pas celui qui rénove.",
+   "cons": "Certains peuvent faire traîner les travaux pour ne pas payer."
+  },
+  "carte-david-lisnard-b42dd118": {
+   "meaning": "Pour garder leur pension, des veuves et des veufs doivent prouver chaque année qu’ils ne sont pas remariés. Ce serait fini.",
+   "pros": "C’est une démarche blessante et inutile.",
+   "cons": "Sans contrôle, des pensions peuvent être versées à tort."
+  },
+  "carte-david-lisnard-8647d3f6": {
+   "meaning": "Des établissements accueilleraient en journée des élèves motivés, avec plus de cours et de suivi.",
+   "pros": "Des élèves de tous les milieux peuvent viser haut.",
+   "cons": "Les autres écoles perdent leurs bons élèves et des moyens."
+  },
+  "carte-david-lisnard-6601f1c9": {
+   "meaning": "Le procureur décide des poursuites et réclame une peine. Il y en aurait deux fois plus.",
+   "pros": "Les affaires sont traitées plus vite.",
+   "cons": "Il faut aussi des juges et des greffiers, sinon l’attente se déplace."
+  },
+  "carte-david-lisnard-224423ec": {
+   "meaning": "Les engrais sont surtout importés et fabriqués avec du gaz. On en ferait en France, sans gaz.",
+   "pros": "Les agriculteurs ne dépendent plus de l’étranger.",
+   "cons": "Ils coûteraient plus cher à produire."
+  },
+  "carte-david-lisnard-01b2e6c5": {
+   "meaning": "Être en France sans papiers serait puni par la justice, ce qui n’est plus le cas depuis 2012.",
+   "pros": "La loi doit s’appliquer, avec une vraie sanction.",
+   "cons": "Une amende ou la prison ne fait pas repartir, et encombre les tribunaux."
+  },
+  "carte-david-lisnard-cf6cb936": {
+   "meaning": "Un médecin ou une infirmière à la retraite pourrait continuer à soigner sans payer de cotisations.",
+   "pros": "Cela aide tout de suite là où l’on manque de soignants.",
+   "cons": "C’est une solution provisoire, et la Sécurité sociale y perd."
+  },
+  "carte-david-lisnard-b035ab0f": {
+   "meaning": "Une heure supplémentaire rapporterait un peu plus qu’une heure normale, mais moins qu’aujourd’hui.",
+   "pros": "Les entreprises proposeraient plus d’heures, car elles coûteraient moins cher.",
+   "cons": "Pour le même effort, le salarié gagnerait moins."
+  },
+  "carte-david-lisnard-8daa12b5": {
+   "meaning": "Les communes s’occuperaient des tout-petits, avec des lieux pour jouer et apprendre.",
+   "pros": "C’est proche des familles, et tout se joue tôt.",
+   "cons": "Les communes n’ont pas toutes les mêmes moyens."
+  },
+  "carte-david-lisnard-8d8eb158": {
+   "meaning": "À la place de parkings et de magasins en bord de ville, on bâtirait des logements.",
+   "pros": "On loge des gens sans prendre de terres agricoles.",
+   "cons": "Il faut racheter, déplacer des commerces et ajouter des transports."
+  },
+  "carte-david-lisnard-3b5ce6e0": {
+   "meaning": "Polluer coûterait plus cher, mais d’autres impôts baisseraient d’autant.",
+   "pros": "Chacun est poussé à polluer moins, sans payer plus au total.",
+   "cons": "Ceux qui ne peuvent pas changer de voiture ou de chauffage y perdent."
+  },
+  "carte-david-lisnard-eaab7975": {
+   "meaning": "Un décret dit comment appliquer une loi. Les régions ou les villes pourraient l’écrire à la place du gouvernement.",
+   "pros": "La loi s’adapte au terrain.",
+   "cons": "Les règles changeraient d’un endroit à l’autre."
+  },
+  "carte-david-lisnard-7e99cdb3": {
+   "meaning": "Un étranger qui doit quitter la France pourrait être enfermé dans un centre bien plus longtemps avant son départ.",
+   "pros": "Cela laisse le temps d’obtenir les papiers nécessaires au départ.",
+   "cons": "C’est priver longtemps de liberté des gens qui n’y sont pas condamnés."
+  },
+  "carte-david-lisnard-69cf0093": {
+   "meaning": "À 65 ans, chacun toucherait une pension de base, payée par les cotisations des actifs, sans condition.",
+   "pros": "Plus aucun retraité sans rien.",
+   "cons": "Ceux qui veulent plus doivent épargner, ce que tous ne peuvent pas faire."
+  },
+  "carte-david-lisnard-a94b91c6": {
+   "meaning": "Des examens identiques dans tout le pays montreraient le niveau de chaque école.",
+   "pros": "On voit où il faut aider.",
+   "cons": "Les écoles peuvent être classées, et les familles fuir les moins bonnes."
+  },
+  "carte-david-lisnard-e98067f1": {
+   "meaning": "À certains âges, chacun devrait passer un examen de santé complet.",
+   "pros": "On découvre plus tôt des maladies graves.",
+   "cons": "Rendre un examen obligatoire gêne la liberté, et les médecins manquent."
+  },
+  "carte-david-lisnard-0be5d7d6": {
+   "meaning": "L’apprentissage mêle école et entreprise. On y entre d’habitude à 16 ans, parfois 15. L’âge serait abaissé.",
+   "pros": "Un jeune qui s’ennuie à l’école apprend un métier.",
+   "cons": "C’est tôt pour choisir sa voie et quitter l’enseignement général."
+  },
+  "carte-jean-luc-melenchon-038aa4d8": {
+   "meaning": "Le cadmium est un métal toxique présent dans certains engrais. Il n’y en aurait plus en 2032.",
+   "pros": "On en mange sans le savoir, et il s’accumule dans le corps.",
+   "cons": "Les engrais sans cadmium sont plus chers et plus rares."
+  },
+  "carte-jean-luc-melenchon-429e3c33": {
+   "meaning": "Cet organisme conseillait l’État sur la laïcité : la liberté de croire ou non, et la neutralité de l’État.",
+   "pros": "Il apaisait les débats avec des avis précis.",
+   "cons": "Ses critiques le trouvaient trop peu ferme."
+  },
+  "carte-jean-luc-melenchon-2258ca32": {
+   "meaning": "On ne pourrait pas transmettre plus de cinq logements à ses héritiers.",
+   "pros": "Le patrimoine est mieux réparti, et des logements se libèrent.",
+   "cons": "Le droit de transmettre ce que l’on possède est limité."
+  },
+  "carte-jean-luc-melenchon-b2085c55": {
+   "meaning": "Le patron ne pourrait pas gagner plus de vingt fois le plus petit salaire de l’entreprise.",
+   "pros": "Les écarts restent raisonnables, et les bas salaires montent.",
+   "cons": "De bons dirigeants peuvent partir, et des contournements existent."
+  },
+  "carte-jean-luc-melenchon-ccf98561": {
+   "meaning": "L’école serait obligatoire jusqu’à 18 ans, au lieu de 16. Entre les deux, il faut déjà être en formation, en emploi ou accompagné.",
+   "pros": "Moins de jeunes sortent sans diplôme.",
+   "cons": "Forcer un jeune qui n’en veut plus n’aide pas toujours."
+  },
+  "carte-jean-luc-melenchon-1c639774": {
+   "meaning": "Ces deux gestes servent à immobiliser une personne. La police n’aurait plus le droit de les utiliser.",
+   "pros": "Ces gestes peuvent tuer.",
+   "cons": "Les policiers doivent pouvoir maîtriser quelqu’un de dangereux."
+  },
+  "carte-jean-luc-melenchon-b0c36fb3": {
+   "meaning": "Des caméras filmeraient partout où les animaux sont tués.",
+   "pros": "On repère et on empêche la maltraitance.",
+   "cons": "Les salariés se sentent surveillés, et l’équipement coûte cher."
+  },
+  "carte-jean-luc-melenchon-0c322140": {
+   "meaning": "Plus de décisions seraient prises en Corse plutôt qu’à Paris.",
+   "pros": "L’île a ses propres besoins et les connaît mieux.",
+   "cons": "D’autres régions pourraient demander la même chose, et la loi ne serait plus la même partout."
+  },
+  "carte-jean-luc-melenchon-c8269d9e": {
+   "meaning": "Les étrangers installés ici voteraient aux municipales. Les Européens le peuvent déjà.",
+   "pros": "Ils vivent ici et paient des impôts locaux.",
+   "cons": "Voter est lié à la nationalité, que l’on peut demander."
+  },
+  "carte-jean-luc-melenchon-d1d0ecf4": {
+   "meaning": "L’État pourrait prendre une usine, par exemple si elle ferme alors qu’elle est utile.",
+   "pros": "On sauve des emplois et des produits essentiels.",
+   "cons": "Cela touche à la propriété et peut faire fuir des investisseurs."
+  },
+  "carte-jean-luc-melenchon-2ed5c1c8": {
+   "meaning": "Le temps donné à une association compterait un peu pour la retraite.",
+   "pros": "Les bénévoles rendent service à tous.",
+   "cons": "Il faut le vérifier et le payer, et le bénévolat est par nature gratuit."
+  },
+  "carte-jean-luc-melenchon-7ffa2d47": {
+   "meaning": "Tu ne paierais plus la petite somme gardée sur chaque soin, ni les suppléments de certains médecins.",
+   "pros": "Se soigner ne dépend plus du porte-monnaie.",
+   "cons": "La Sécurité sociale paie plus, et des spécialistes peuvent partir."
+  },
+  "carte-jean-luc-melenchon-e77e1a3f": {
+   "meaning": "La France proposerait de réécrire les règles de l’Union, puis les Français voteraient.",
+   "pros": "L’Europe serait plus proche de ce que veulent les gens.",
+   "cons": "Il faut l’accord des autres pays, très difficile à obtenir."
+  },
+  "carte-jean-luc-melenchon-56db2f11": {
+   "meaning": "L’eau de certaines communes contient trop de pesticides ou de polluants. Elle serait traitée ou remplacée.",
+   "pros": "Boire une eau saine est un droit.",
+   "cons": "Traiter l’eau coûte cher : la facture peut monter."
+  },
+  "carte-jean-luc-melenchon-d546aa4c": {
+   "meaning": "La loi de 1905 sépare les religions et l’État. Seuls les avantages qu’elle prévoit seraient gardés.",
+   "pros": "L’État ne doit pas financer les religions.",
+   "cons": "Des associations religieuses font aussi de l’aide sociale."
+  },
+  "carte-jean-luc-melenchon-3966dc38": {
+   "meaning": "Le glyphosate tue les mauvaises herbes, les néonicotinoïdes tuent les insectes. Ils seraient interdits sans attendre.",
+   "pros": "Les abeilles, l’eau et les agriculteurs sont protégés.",
+   "cons": "Sans solution prête, des récoltes peuvent être perdues."
+  },
+  "carte-jean-luc-melenchon-b4b0f8a7": {
+   "meaning": "Une entreprise ne pourrait pas avoir trop de CDD et d’intérimaires.",
+   "pros": "Plus de salariés ont un emploi stable.",
+   "cons": "Certains métiers dépendent des saisons et ont besoin de souplesse."
+  },
+  "carte-jean-luc-melenchon-0a3c165a": {
+   "meaning": "Le bac pro se prépare en trois ans. Il en prendrait quatre, comme avant 2009.",
+   "pros": "Les élèves ont le temps d’apprendre leur métier.",
+   "cons": "Une année de plus coûte cher et peut décourager."
+  },
+  "carte-jean-luc-melenchon-1ad7ed6f": {
+   "meaning": "Un couple marié ou pacsé paie ensemble, souvent moins d’impôt. Chacun paierait seul, avec une aide par enfant.",
+   "pros": "Le système actuel avantage les couples aisés.",
+   "cons": "Des couples où un seul travaille paieraient plus."
+  },
+  "carte-jean-luc-melenchon-513bca86": {
+   "meaning": "Il y aurait assez de places pour héberger ceux qui arrivent, et un seul endroit pour leurs démarches.",
+   "pros": "Plus de campements dans la rue, et des démarches rapides.",
+   "cons": "C’est cher, et certains craignent plus d’arrivées."
+  },
+  "carte-jean-luc-melenchon-abc5ed9e": {
+   "meaning": "Cet accord facilite le commerce entre l’Europe et des pays d’Amérique du Sud, comme le Brésil. La France le quitterait.",
+   "pros": "Nos éleveurs sont protégés de la viande importée.",
+   "cons": "Nos vins, fromages et machines se vendent moins bien là-bas."
+  },
+  "carte-jean-luc-melenchon-9ec3cc7e": {
+   "meaning": "Un avion ne pourrait plus faire un trajet que le train fait en moins de quatre heures.",
+   "pros": "Le train pollue beaucoup moins.",
+   "cons": "Certaines villes sont mal desservies, et des correspondances se compliquent."
+  },
+  "carte-jean-luc-melenchon-25977f11": {
+   "meaning": "Des applications jouent le rôle d’un ami ou d’un amoureux. Elles seraient interdites.",
+   "pros": "Elles peuvent isoler et rendre dépendants, surtout les jeunes.",
+   "cons": "Des personnes seules y trouvent du réconfort, et c’est dur à définir."
+  },
+  "carte-jean-luc-melenchon-0804993b": {
+   "meaning": "Un élu ne pourrait avoir qu’un mandat à la fois, et pas trop longtemps de suite.",
+   "pros": "Il se consacre à sa tâche, et les visages changent.",
+   "cons": "On perd des élus expérimentés, connus de leur territoire."
+  },
+  "carte-jean-luc-melenchon-708c0c04": {
+   "meaning": "Les représentants des salariés pourraient bloquer un licenciement, le temps d’examiner d’autres solutions.",
+   "pros": "On évite des licenciements abusifs.",
+   "cons": "Une entreprise en difficulté perd un temps précieux."
+  },
+  "carte-jean-luc-melenchon-d6bdc583": {
+   "meaning": "À Mayotte, certains titres ne permettent pas d’aller ailleurs en France, et la nationalité par la naissance y est limitée. Ce serait fini.",
+   "pros": "Les mêmes règles s’appliquent partout en France.",
+   "cons": "L’île reçoit déjà beaucoup plus d’arrivées qu’elle ne peut en accueillir."
+  },
+  "carte-jean-luc-melenchon-d065eeb2": {
+   "meaning": "Une personne illettrée est allée à l’école mais ne sait pas bien lire. Il n’y en aurait plus en 2032.",
+   "pros": "Lire est la base pour travailler et se débrouiller.",
+   "cons": "L’objectif est très ambitieux en si peu de temps."
+  },
+  "carte-edouard-philippe-b01c50fd": {
+   "meaning": "Des personnes âgées ou handicapées vivraient à plusieurs, avec de l’aide, au lieu d’être seules ou en établissement.",
+   "pros": "On garde sa liberté sans être isolé.",
+   "cons": "Il faut du personnel, et tout le monde n’aime pas la colocation."
+  },
+  "carte-edouard-philippe-1d2e2355": {
+   "meaning": "Les loyers seraient taxés à un taux unique, comme les dividendes, au lieu de s’ajouter aux autres revenus.",
+   "pros": "C’est simple, et cela donne envie de louer.",
+   "cons": "Les plus riches y gagnent, car ils paient aujourd’hui un taux plus élevé."
+  },
+  "carte-edouard-philippe-6bff86e7": {
+   "meaning": "Toute l’Europe punirait ensemble ceux qui font passer des migrants contre de l’argent.",
+   "pros": "Ces réseaux mettent des vies en danger.",
+   "cons": "Les personnes trouvent d’autres routes si rien n’est légal."
+  },
+  "carte-edouard-philippe-c1adc662": {
+   "meaning": "Le téléphone serait interdit toute la journée, y compris au lycée.",
+   "pros": "Les élèves se concentrent et se parlent plus.",
+   "cons": "Au lycée, des élèves de 18 ans peuvent se gérer, et il faut surveiller."
+  },
+  "carte-edouard-philippe-f10c0746": {
+   "meaning": "Cette note de A à E dit si un aliment est bon pour la santé. Aujourd’hui, les marques choisissent de l’afficher.",
+   "pros": "On compare facilement et on mange mieux.",
+   "cons": "Des produits traditionnels, comme les fromages, sont mal notés."
+  },
+  "carte-edouard-philippe-8be73e91": {
+   "meaning": "Un réserviste a une vie normale et aide l’armée quelques jours par an. Il y en aurait cinq fois plus.",
+   "pros": "En cas de crise, le pays peut compter sur eux.",
+   "cons": "Il faut les former, les équiper et l’accord de leur patron."
+  },
+  "carte-edouard-philippe-23340c87": {
+   "meaning": "Chacun aurait un compte pour sa retraite, avec 500 € offerts par l’État pour commencer.",
+   "pros": "Même les plus modestes ont une épargne.",
+   "cons": "500 € pour chacun, c’est très cher, et placer comporte un risque."
+  },
+  "carte-edouard-philippe-d1ed8d92": {
+   "meaning": "Aujourd’hui, une victime a un délai pour porter plainte. Il n’y en aurait plus pour ces crimes.",
+   "pros": "Parler prend parfois toute une vie.",
+   "cons": "Longtemps après, les preuves ont disparu et le procès peut décevoir."
+  },
+  "carte-edouard-philippe-8ab50d4b": {
+   "meaning": "Ces règles disent comment l’État et les villes achètent. Il ne resterait que les règles européennes.",
+   "pros": "Les achats sont plus rapides et plus simples.",
+   "cons": "Ces règles évitent aussi le favoritisme."
+  },
+  "carte-edouard-philippe-a22d99db": {
+   "meaning": "Un maire pourrait punir lui-même, par exemple avec une amende, les petites infractions.",
+   "pros": "La réponse est rapide, là où ça se passe.",
+   "cons": "Punir est le rôle d’un juge, et un maire peut être partial."
+  },
+  "carte-edouard-philippe-fa67da92": {
+   "meaning": "Un hôpital choisirait lui-même ses médecins, ses salaires et ses achats.",
+   "pros": "Il recrute vite et s’adapte à ses patients.",
+   "cons": "Les hôpitaux riches attirent tout le monde, au détriment des autres."
+  },
+  "carte-edouard-philippe-641da200": {
+   "meaning": "Les parents paieraient si leur enfant harcèle un autre élève ou manque trop souvent l’école.",
+   "pros": "Les parents sont poussés à réagir.",
+   "cons": "Une amende peut aggraver la situation d’une famille en difficulté."
+  },
+  "carte-edouard-philippe-b5afc3ba": {
+   "meaning": "Cet accord donne des règles à part aux Algériens qui viennent vivre en France. Il serait annulé.",
+   "pros": "Tous les étrangers suivent les mêmes règles.",
+   "cons": "Les relations avec l’Algérie peuvent se dégrader encore."
+  },
+  "carte-edouard-philippe-ec3181b9": {
+   "meaning": "Les juges et les procureurs ne pourraient plus faire partie d’un syndicat.",
+   "pros": "Un juge doit être et paraître neutre.",
+   "cons": "Se syndiquer est un droit, et cela protège leur indépendance."
+  },
+  "carte-edouard-philippe-edbbfee1": {
+   "meaning": "L’eau sortie des stations d’épuration servirait par exemple à arroser ou à nettoyer les rues.",
+   "pros": "On économise l’eau potable quand il fait sec.",
+   "cons": "Il faut bien la traiter, et les rivières en reçoivent moins."
+  },
+  "carte-edouard-philippe-670d603b": {
+   "meaning": "Des étrangers expulsés seraient envoyés dans un centre situé dans un pays africain, en attendant leur retour.",
+   "pros": "Les départs ont vraiment lieu.",
+   "cons": "Leurs droits sont plus difficiles à garantir si loin, et le coût est élevé."
+  },
+  "carte-natacha-polony-eae8c396": {
+   "meaning": "Une maison de santé réunit médecins, infirmiers et kinés au même endroit. Il y en aurait 500 de plus.",
+   "pros": "Les soignants travaillent ensemble et s’installent plus volontiers.",
+   "cons": "Des murs ne suffisent pas s’il n’y a pas de médecins."
+  },
+  "carte-natacha-polony-c1b90464": {
+   "meaning": "Les communes d’outre-mer choisiraient davantage leurs impôts et leurs dépenses.",
+   "pros": "Elles connaissent leurs besoins et décident plus vite.",
+   "cons": "Les plus pauvres auront peu de recettes sans l’aide de l’État."
+  },
+  "carte-natacha-polony-512b0d32": {
+   "meaning": "La France fabriquerait ses avions contre les incendies, au lieu d’attendre ceux d’autres pays.",
+   "pros": "Les feux augmentent, et les avions actuels vieillissent.",
+   "cons": "Peu d’avions seraient vendus : ils coûteraient très cher."
+  },
+  "carte-natacha-polony-8c51eaaa": {
+   "meaning": "Un directeur d’école est aussi enseignant. Il aurait un vrai statut, avec du temps et de l’autorité.",
+   "pros": "Il gère mieux son école et ses équipes.",
+   "cons": "Des enseignants ne veulent pas d’un chef."
+  },
+  "carte-natacha-polony-41f4ffbd": {
+   "meaning": "Les internes sont de futurs médecins qui travaillent à l’hôpital. Ils seraient bien mieux payés.",
+   "pros": "Ils font de très longues semaines pour peu d’argent.",
+   "cons": "L’hôpital manque déjà de moyens."
+  },
+  "carte-natacha-polony-a941523e": {
+   "meaning": "Des juges, des procureurs et des enquêteurs ne s’occuperaient que des violences sexuelles.",
+   "pros": "Les victimes sont mieux écoutées, par des gens formés.",
+   "cons": "Il faut plus de monde, sinon les autres affaires attendent."
+  },
+  "carte-natacha-polony-4ebc3c60": {
+   "meaning": "Certaines réductions d’impôt seraient supprimées ou limitées. Ceux qui en profitent paieraient plus.",
+   "pros": "Certaines coûtent cher et servent surtout à ceux qui savent les utiliser.",
+   "cons": "Pour ceux qui les perdent, c’est une hausse d’impôt."
+  },
+  "carte-natacha-polony-c6da8b93": {
+   "meaning": "Si assez de citoyens signent peu après le vote d’une loi, elle pourrait être supprimée.",
+   "pros": "Les citoyens gardent la main entre deux élections.",
+   "cons": "Un groupe très organisé pourrait bloquer une réforme voulue par la majorité."
+  },
+  "carte-natacha-polony-8e82fa26": {
+   "meaning": "Aucun enfant handicapé ne resterait sans école ou sans solution adaptée.",
+   "pros": "L’école est un droit pour tous.",
+   "cons": "Il manque des accompagnants et des places : la promesse est dure à tenir."
+  },
+  "carte-natacha-polony-81b2c262": {
+   "meaning": "Beaucoup de personnes arrivent à Mayotte depuis les Comores, juste à côté. L’aide dépendrait des efforts de ce pays pour l’empêcher.",
+   "pros": "C’est un moyen de pression efficace.",
+   "cons": "Moins d’aide, c’est plus de pauvreté, donc plus de départs."
+  },
+  "carte-natacha-polony-b7865a69": {
+   "meaning": "Les écoles et les hôpitaux serviraient d’abord des produits français.",
+   "pros": "On soutient nos agriculteurs et on mange local.",
+   "cons": "Les repas peuvent coûter plus cher, et tout ne pousse pas ici."
+  },
+  "carte-natacha-polony-6663e192": {
+   "meaning": "Plus de marchandises voyageraient en train, et moins en camion.",
+   "pros": "Moins de pollution, de bruit et de bouchons.",
+   "cons": "Il faut rénover les voies, et le camion est plus souple."
+  },
+  "carte-natacha-polony-93f16661": {
+   "meaning": "On créerait un million d’emplois dans l’industrie, en misant sur sept secteurs choisis.",
+   "pros": "Des usines font vivre des villes entières.",
+   "cons": "L’État peut miser sur les mauvais secteurs, et il manque des ouvriers formés."
+  },
+  "carte-natacha-polony-251ef012": {
+   "meaning": "Une personne malade ou âgée sans médecin en aurait un en moins de six mois.",
+   "pros": "Ce sont ceux qui en ont le plus besoin.",
+   "cons": "Sans médecins en plus, d’autres patients attendront."
+  },
+  "carte-natacha-polony-dae1cd23": {
+   "meaning": "Un enfant victime de violences aurait des soins et un avocat sans rien payer.",
+   "pros": "La famille n’a pas à compter pour l’aider à se reconstruire.",
+   "cons": "Il faut trouver l’argent et assez de spécialistes."
+  },
+  "carte-natacha-polony-7cdda7c1": {
+   "meaning": "Aujourd’hui, l’aide baisse quand la personne travaille. Elle en garderait une partie.",
+   "pros": "Travailler devient intéressant, sans peur de tout perdre.",
+   "cons": "L’aide est faite pour ceux qui ne peuvent pas travailler."
+  },
+  "carte-natacha-polony-3539bbd9": {
+   "meaning": "Après la seconde, il n’y aurait plus de filière technologique, entre le bac général et le bac pro.",
+   "pros": "L’orientation est plus simple à comprendre.",
+   "cons": "Cette voie réussit à des élèves qui aiment apprendre par la pratique."
+  },
+  "carte-natacha-polony-58939cda": {
+   "meaning": "Dans certains territoires, l’eau est coupée plusieurs heures ou jours. Elle coulerait toujours.",
+   "pros": "C’est un besoin vital, normal partout ailleurs en France.",
+   "cons": "Les réseaux sont à refaire : c’est long et très cher."
+  },
+  "carte-bruno-retailleau-80476f7d": {
+   "meaning": "Quand on donne une grosse somme, on paie souvent un impôt. Il disparaîtrait jusqu’à un certain montant.",
+   "pros": "L’argent aide les jeunes plus tôt, par exemple pour se loger.",
+   "cons": "Cela profite surtout à ceux qui ont des proches aisés."
+  },
+  "carte-bruno-retailleau-76c0999b": {
+   "meaning": "Si tu mets 100 € de côté pour ta retraite, l’État t’en rendrait 30, même sans payer d’impôt sur le revenu.",
+   "pros": "Les revenus modestes peuvent aussi se préparer une meilleure retraite.",
+   "cons": "Quand on gagne peu, on n’a souvent rien à mettre de côté."
+  },
+  "carte-bruno-retailleau-6a32808a": {
+   "meaning": "Chaque région scolaire aurait un établissement où les élèves très perturbateurs vivent et travaillent, avec des règles strictes.",
+   "pros": "Les classes sont plus calmes, et ces élèves sont encadrés.",
+   "cons": "Les regrouper peut renforcer leurs difficultés."
+  },
+  "carte-bruno-retailleau-d73f6a6e": {
+   "meaning": "Un étranger aurait des points selon ses diplômes, son métier ou son français. Avec assez de points, il pourrait venir.",
+   "pros": "Le pays choisit selon ses besoins.",
+   "cons": "Des métiers essentiels, peu diplômés, seraient laissés de côté."
+  },
+  "carte-bruno-retailleau-4292b277": {
+   "meaning": "Quand il y a trop d’électricité, on ralentit ou on arrête parfois des réacteurs. Les arrêter pour cette raison serait interdit.",
+   "pros": "Une centrale construite doit servir au maximum.",
+   "cons": "Le réseau doit rester équilibré : trop de courant est aussi un problème."
+  },
+  "carte-bruno-retailleau-4a593b5a": {
+   "meaning": "Le nombre de règles arrêterait de grossir : pour en ajouter une, il faudrait en enlever une autre.",
+   "pros": "Cela oblige à faire le tri au lieu d’empiler.",
+   "cons": "On pourrait devoir enlever une règle utile pour en créer une autre."
+  },
+  "carte-bruno-retailleau-86de9193": {
+   "meaning": "Une entreprise pourrait ouvrir une petite crèche pour ses salariés beaucoup plus vite.",
+   "pros": "Il manque des places, et les parents attendent.",
+   "cons": "Vérifier la sécurité des bébés demande du temps."
+  },
+  "carte-bruno-retailleau-35ec89d2": {
+   "meaning": "On formerait beaucoup plus de vétérinaires, surtout pour les campagnes.",
+   "pros": "Des éleveurs ne trouvent plus personne pour leurs animaux.",
+   "cons": "Former prend des années, et beaucoup préfèrent les villes."
+  },
+  "carte-bruno-retailleau-3e7f3a2a": {
+   "meaning": "L’armée mettrait cinq fois plus d’argent dans l’intelligence artificielle.",
+   "pros": "Les autres pays avancent vite : il ne faut pas décrocher.",
+   "cons": "Laisser une machine aider à tuer inquiète beaucoup de monde."
+  },
+  "carte-bruno-retailleau-448ce96b": {
+   "meaning": "Celui qui loue un logement pourrait déduire chaque année 4 % du prix d’achat de ses loyers imposables.",
+   "pros": "Louer rapporte assez pour que des gens investissent.",
+   "cons": "C’est un cadeau fiscal à des ménages souvent aisés."
+  },
+  "carte-bruno-retailleau-786b55b2": {
+   "meaning": "Quand un enfant est placé, les allocations iraient à la famille ou au service qui s’en occupe.",
+   "pros": "L’argent suit l’enfant.",
+   "cons": "Les parents ont besoin de moyens pour préparer son retour."
+  },
+  "carte-bruno-retailleau-1a669244": {
+   "meaning": "Une rupture conventionnelle, c’est quitter un CDI d’un commun accord. Le chômage durerait six mois au plus.",
+   "pros": "Certains s’en servent pour s’arrêter aux frais de tous.",
+   "cons": "Des salariés poussés vers la sortie seraient pénalisés."
+  },
+  "carte-bruno-retailleau-9156f8c2": {
+   "meaning": "Les élèves auraient des notes sur 20, et devraient avoir le niveau pour passer dans la classe suivante.",
+   "pros": "C’est clair pour les familles, et chacun repart sur de bonnes bases.",
+   "cons": "Redoubler décourage souvent, sans toujours aider."
+  },
+  "carte-bruno-retailleau-5140336a": {
+   "meaning": "Ta facture d’électricité baisserait de 5 %, par exemple avec moins de taxes.",
+   "pros": "C’est du pouvoir d’achat tout de suite.",
+   "cons": "La baisse est payée par l’État, et profite à tous, même aux plus aisés."
+  },
+  "carte-bruno-retailleau-d566a824": {
+   "meaning": "Pour ses données et ses logiciels importants, l’État choisirait d’abord des entreprises européennes.",
+   "pros": "Nos données restent à l’abri d’autres pays.",
+   "cons": "Les outils américains sont parfois meilleurs ou moins chers."
+  },
+  "carte-bruno-retailleau-ddda1fe5": {
+   "meaning": "Le principe de précaution demande de freiner en cas de doute sur un danger. On ferait plutôt répondre chacun de ses actes.",
+   "pros": "L’innovation n’est plus bloquée par la peur.",
+   "cons": "Pour la santé et la nature, il est parfois trop tard pour réparer."
+  },
+  "carte-bruno-retailleau-1660138e": {
+   "meaning": "Les HLM iraient d’abord à ceux qui travaillent et à ceux qui ont des enfants.",
+   "pros": "Des salariés modestes n’arrivent pas à se loger près de leur travail.",
+   "cons": "Des personnes sans emploi ou seules attendraient encore plus longtemps."
+  },
+  "carte-bruno-retailleau-5931e85e": {
+   "meaning": "Un jeune qui a quitté l’école devrait suivre une préparation à un métier.",
+   "pros": "On ne laisse personne sans rien faire.",
+   "cons": "L’obligation marche mal sans l’envie du jeune."
+  },
+  "carte-bruno-retailleau-d988e8c0": {
+   "meaning": "Professeur, médecin, entraîneur : toute personne qui soupçonne des violences sur un enfant devrait le dire.",
+   "pros": "Trop d’enfants ne sont pas crus ou pas vus.",
+   "cons": "Par peur, on peut signaler trop, et noyer les vrais cas."
+  },
+  "carte-bruno-retailleau-7dd92931": {
+   "meaning": "Travailler au-delà de 65 ans augmenterait ta pension de 5 % par an.",
+   "pros": "Ceux qui veulent continuer sont récompensés.",
+   "cons": "Tous n’ont pas la santé ou un métier qui le permet."
+  },
+  "carte-bruno-retailleau-a91ccb71": {
+   "meaning": "Les barrages produisent du courant avec l’eau. Les moderniser donnerait la puissance de plusieurs réacteurs.",
+   "pros": "C’est propre et disponible quand on en a besoin.",
+   "cons": "Les travaux touchent les rivières, et l’eau manque parfois."
+  },
+  "carte-bruno-retailleau-1ecce8c9": {
+   "meaning": "L’argent européen pour les agriculteurs ne pourrait pas baisser pendant sept ans.",
+   "pros": "Ils peuvent investir sans craindre pour demain.",
+   "cons": "D’autres besoins, comme la défense, réclament aussi ce budget."
+  },
+  "carte-bruno-retailleau-da4053d3": {
+   "meaning": "La Constitution citerait à la fois la laïcité et l’héritage religieux juif et chrétien de la France.",
+   "pros": "Elle dit d’où vient le pays et comment il vit.",
+   "cons": "Citer des religions peut contredire la neutralité de l’État."
+  },
+  "carte-bruno-retailleau-dd9cda1c": {
+   "meaning": "Ceux qui s’occupent des enfants à la cantine ou après l’école auraient un vrai diplôme et un statut.",
+   "pros": "C’est un métier, et les enfants sont mieux encadrés.",
+   "cons": "Les mairies paieraient plus, et recruter serait plus difficile."
+  },
+  "carte-dominique-de-villepin-c5f73caa": {
+   "meaning": "Le groupe avec le plus de députés aurait 15 jours pour essayer de former un gouvernement.",
+   "pros": "Le résultat des élections compte vraiment.",
+   "cons": "Arriver premier ne veut pas dire avoir une majorité."
+  },
+  "carte-dominique-de-villepin-cbf79f54": {
+   "meaning": "Plusieurs pays et entreprises d’Europe s’uniraient pour développer l’intelligence artificielle, avec beaucoup d’argent.",
+   "pros": "Seule, aucune nation ne rattrape les États-Unis ou la Chine.",
+   "cons": "La somme est énorme, et les grands projets communs avancent lentement."
+  },
+  "carte-dominique-de-villepin-13cca3ad": {
+   "meaning": "Chaque supermarché devrait avoir un coin pour les produits bio et de la région.",
+   "pros": "Les producteurs proches vendent mieux.",
+   "cons": "Les magasins choisissent déjà selon leurs clients."
+  },
+  "carte-dominique-de-villepin-2cdccf81": {
+   "meaning": "Un nouvel organisme aiderait à transformer les découvertes en produits utiles.",
+   "pros": "On cherche bien en France, mais on en fait peu d’usines.",
+   "cons": "Un organisme de plus s’ajoute à ceux qui existent."
+  },
+  "carte-dominique-de-villepin-5808e032": {
+   "meaning": "Une entreprise qui donne 2 millions à ses propriétaires devrait donner 1 million à ses salariés.",
+   "pros": "Les bénéfices sont mieux partagés avec ceux qui travaillent.",
+   "cons": "Des investisseurs pourraient préférer placer leur argent ailleurs."
+  },
+  "carte-dominique-de-villepin-25572612": {
+   "meaning": "Les médiateurs parlent avec les habitants et calment les tensions. Il y en aurait deux fois plus.",
+   "pros": "Le dialogue évite que les conflits dégénèrent.",
+   "cons": "Ils ne remplacent pas la police ni l’emploi."
+  },
+  "carte-dominique-de-villepin-fb88b09b": {
+   "meaning": "Un organisme neutre donnerait des chiffres fiables sur l’immigration.",
+   "pros": "On débat sur des faits, pas sur des rumeurs.",
+   "cons": "Des organismes publient déjà ces chiffres."
+  },
+  "carte-dominique-de-villepin-6a42f2d4": {
+   "meaning": "Des juges formés ne traiteraient que les affaires de pollution et d’environnement.",
+   "pros": "Ces dossiers sont techniques et souvent peu punis.",
+   "cons": "Créer un tribunal coûte cher, et les autres manquent de juges."
+  },
+  "carte-dominique-de-villepin-c48ab117": {
+   "meaning": "Après 60 ans, on ne peut plus demander certaines aides au handicap. Cette limite disparaîtrait.",
+   "pros": "Le handicap n’a pas d’âge.",
+   "cons": "Beaucoup plus de personnes y auraient droit : la dépense grimpe."
+  },
+  "carte-dominique-de-villepin-d95dfb0a": {
+   "meaning": "Un service protégerait les entreprises françaises contre le vol de secrets.",
+   "pros": "Des emplois et des inventions sont en jeu.",
+   "cons": "Des services s’en occupent déjà."
+  },
+  "carte-dominique-de-villepin-1586b36b": {
+   "meaning": "Cinq pays européens se réuniraient pour décider vite des questions de défense.",
+   "pros": "En cas de crise, on n’attend pas l’accord de tous.",
+   "cons": "Les pays laissés dehors se sentiraient moins protégés."
+  },
+  "carte-dominique-de-villepin-f92d82ef": {
+   "meaning": "Au-delà d’une certaine somme dans l’année, tu ne paierais plus rien pour tes soins.",
+   "pros": "Une maladie grave ne doit ruiner personne.",
+   "cons": "C’est à la Sécurité sociale de payer la différence, donc à tous."
+  },
+  "carte-dominique-de-villepin-7166b3b0": {
+   "meaning": "Les grandes fermes qui vendent à l’étranger auraient des règles adaptées à leur taille.",
+   "pros": "La France reste forte dans le monde agricole.",
+   "cons": "Les petites fermes craignent d’être oubliées."
+  },
+  "carte-dominique-de-villepin-b2f09eaa": {
+   "meaning": "Une équipe auprès du Premier ministre suivrait l’apprentissage du français, l’emploi et le logement des étrangers.",
+   "pros": "Quelqu’un est enfin responsable de l’ensemble.",
+   "cons": "C’est une structure de plus, sans garantie de résultat."
+  },
+  "carte-dominique-de-villepin-c54c214c": {
+   "meaning": "Le travail d’intérêt général est une peine utile, non payée, comme entretenir un parc. Il serait organisé le jour même.",
+   "pros": "La peine commence vite et a du sens.",
+   "cons": "Il faut assez de places dans les mairies et les associations."
+  },
+  "carte-dominique-de-villepin-0d81cdf5": {
+   "meaning": "Dans la direction des entreprises, il faudrait au moins 40 % de femmes et 40 % d’hommes. La loi le prévoit déjà par étapes dans les grandes.",
+   "pros": "Sans règle, les choses avancent trop lentement.",
+   "cons": "On devrait choisir sur les compétences seulement."
+  },
+  "carte-dominique-de-villepin-0bc61e02": {
+   "meaning": "Un aidant s’occupe d’un proche malade, âgé ou handicapé. Il aurait des droits à son travail, comme des horaires adaptés.",
+   "pros": "Ils s’épuisent en silence et méritent d’être aidés.",
+   "cons": "Les petites entreprises peuvent avoir du mal à s’organiser."
+  },
+  "carte-dominique-de-villepin-d8e41366": {
+   "meaning": "L’école parlerait davantage d’alimentation, de sommeil ou d’addictions.",
+   "pros": "Les bonnes habitudes se prennent jeune.",
+   "cons": "Le programme est déjà chargé, et c’est d’abord le rôle des parents."
+  },
+  "carte-dominique-de-villepin-b3cf71b1": {
+   "meaning": "Une école privée recevrait plus ou moins d’argent public selon qu’elle accueille des élèves de tous les milieux.",
+   "pros": "L’argent de tous doit servir à tous.",
+   "cons": "Les écoles privées tiennent à choisir leurs élèves et leur projet."
+  }
+ }
 }
